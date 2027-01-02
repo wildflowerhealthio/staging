@@ -1,0 +1,1221 @@
+<!DOCTYPE HTML>
+<html lang="en" class="navy sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Seeding - Wildflower, Read in Order</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="The Wildflower code, read in domain order: chapters of prose with the source they explain.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../../assets/book-fa5a599e.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "navy";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../../searchindex-24aa05ae.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc-8bbbedde.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('navy')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Wildflower, Read in Order</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/wildflowerhealthio/Wildflower" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <!-- markdownlint-disable-file first-line-heading -->
+<h1 id="seeding"><a class="header" href="#seeding">Seeding</a></h1>
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs"><code>authorization-server-rust/src/seeding.rs</code></a></p>
+
+<p><strong>Some rows must exist before anyone can ask for anything</strong>: a key to sign tokens with, the server’s own clients, and the clients of the Owner’s way in from a browser. Seeding writes them at every boot, and is safe to run again. The signing key is inserted only when no key is active, and never rotated. The server’s own clients are <strong>upserted</strong>: rewritten to match the code every boot, so their registrations follow the host’s configuration and a store written by another build is corrected. The Launcher’s and the Authorization app’s clients are <a href="../domain/client.html#item-is_host_ensured_client">ensured</a>: <strong>the host defines their registrations too</strong>, for the launcher and Authorization app it is configured with, though between boots they are trusted on first use, so what the Owner approves for them (a preview’s redirect) lasts until the next boot. An upsert keeps a row’s registration time, any disable the Owner set, and its <a href="../domain/client.html#item-RefreshPolicy">refresh policy</a>: each client is inserted with its policy, and from then on only the Owner changes it. Migration <code>0050</code> gave the rows that already existed the same policies, and a test holds the two together.</p>
+<p><strong>What every boot ensures is what the Owner can’t be left without.</strong> The App Catalog and Server Docs come with a server too, but the Owner may remove them, so a <a href="../persistence/sqlite-grant-store.html#item-MIGRATIONS">migration</a> sets them up instead: it runs once, so a removed one stays removed. No other app is seeded. Its client is created when the Owner adds the app, or approves its first sign-in.</p>
+<h2 id="seeding-1"><a class="header" href="#seeding-1"><code>seeding</code></a></h2>
+<div id="item-seeding" class="item-anchor"></div>
+
+<p>First-boot seeding for the grant store: the signing key, the essential
+clients (the host app’s client and the browser-session client), the FHIR
+server UI’s client, and the clients of the launcher and the Authorization
+app the server is configured with. Safe to call on every boot — the
+signing key is inserted only when none exists (never rotated), and every
+client is re-applied as an upsert so its registration always matches the
+host’s configuration, correcting any drift in the stored rows: the
+server-defined ones, and the Launcher’s and the Authorization app’s, whose
+registrations the host defines though they stay trusted on first use
+between boots. Each client is inserted with its refresh policy, which the
+upsert leaves as the Owner set it.</p>
+<p>Any other app’s client is created when the Owner adds the app or approves
+its first sign-in. The App Catalog and Server Docs, which the Owner may
+remove, are set up once, by migration <code>0059</code>, and WatchLifts’ settings page,
+which no catalog lists, by <code>0052</code>.</p>
+<h3 id="open_and_seed_store"><a class="header" href="#open_and_seed_store"><code>open_and_seed_store</code></a></h3>
+<p><a href="setup.html#item-setup_authorization_server"><code>setup_authorization_server</code></a> calls it first, and the server doesn’t start if it fails. A key is generated before the write scope opens, because generating an RSA key is slow.</p>
+<div id="item-open_and_seed_store" class="item-anchor"></div>
+
+<p>Wrap the host-owned connection <code>pool</code> in a grant store (applying
+migrations) and run the runtime-derived first-boot seeding steps from
+<code>config</code> — the signing key, the essential clients, the FHIR server UI’s
+client, and the clients of the launcher and the Authorization app the
+server is configured with. Safe to call on every boot.</p>
+<h4 id="errors"><a class="header" href="#errors">Errors</a></h4>
+<p>Returns an error if the store cannot be created (migrations) or if any seeding
+step fails.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub fn open_and_seed_store(
+    pool: DieselPool,
+    config: &amp;AuthorizationServerConfig,
+) -&gt; anyhow::Result&lt;SqliteGrantStore&gt; {
+    let store = SqliteGrantStore::new(pool).context("failed to open grant store")?;
+    // RSA key generation is slow, so it runs before the write lock is taken,
+    // and only on a boot that finds no active key.
+    let candidate_signing_key = if store
+        .read(|tx| tx.active_signing_key())
+        .context("failed to read signing keys")?
+        .is_none()
+    {
+        Some(SigningKey::generate().context("failed to generate signing key")?)
+    } else {
+        None
+    };
+    store.write(|tx| -&gt; anyhow::Result&lt;()&gt; {
+        ensure_some_active_signing_key(tx, candidate_signing_key)
+            .context("failed to seed signing key")?;
+        ensure_essential_clients(tx, &amp;config.host_app_client_scopes)
+            .context("failed to seed the essential clients")?;
+        ensure_fhir_ui_client(tx, &amp;config.fhir_ui_client_id, &amp;config.server_origin)
+            .context("failed to seed the FHIR server UI client")?;
+        ensure_launcher_client(tx, &amp;config.launcher_url)
+            .context("failed to ensure the launcher's client")?;
+        ensure_authorization_app_client(tx, &amp;config.authorization_url)
+            .context("failed to ensure the Authorization app's client")
+    })?;
+    Ok(store)
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L111-L140"><code>authorization-server-rust/src/seeding.rs</code> lines 111–140</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="ensure_some_active_signing_key"><a class="header" href="#ensure_some_active_signing_key"><code>ensure_some_active_signing_key</code></a></h4>
+<div id="item-ensure_some_active_signing_key" class="item-anchor"></div>
+
+<p>Insert <code>candidate</code>, generated before the scope opened, as the active
+signing key if none is active; otherwise leave the existing keys alone.
+Idempotent — safe to call on every boot.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensure_some_active_signing_key(
+    tx: &amp;mut impl SigningKeysTx,
+    candidate: Option&lt;SigningKey&gt;,
+) -&gt; anyhow::Result&lt;()&gt; {
+    let existing = tx.active_signing_key().context("read signing keys")?;
+    if existing.is_some() {
+        return Ok(());
+    }
+    let mut key = candidate.context("the active signing key vanished during seeding")?;
+    key.is_active = true;
+    tx.insert_signing_key(&amp;key).context("insert signing key")?;
+    Ok(())
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L330-L342"><code>authorization-server-rust/src/seeding.rs</code> lines 330–342</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="ensure_essential_clients"><a class="header" href="#ensure_essential_clients"><code>ensure_essential_clients</code></a></h4>
+<p>The host app’s and the browser-session <a href="setup.html#the-servers-own-clients">clients</a> are server-defined, public, and have no redirect URIs. The browser-session client has no grant type: its tokens are minted only at <code>/oauth/sign-in</code> and by the pairing page’s poll, and neither is an OAuth flow.</p>
+<div id="item-ensure_essential_clients" class="item-anchor"></div>
+
+<p>Ensure the essential clients — the host app’s client
+(<a href="setup.html#item-WILDFLOWER_HOST_APP_CLIENT_ID"><code>crate::WILDFLOWER_HOST_APP_CLIENT_ID</code></a>) and the browser-session client
+(<a href="setup.html#item-BROWSER_SESSION_CLIENT_ID"><code>crate::BROWSER_SESSION_CLIENT_ID</code></a>) — match the code’s definitions.
+Upserted on every boot so their policy always matches: the host app’s
+client is allowed <code>host_app_client_scopes</code> (the live app sources them from
+<code>tauri-shared-config.json</code>; see <a href="setup.html#item-default_host_app_client_scopes"><code>crate::default_host_app_client_scopes</code></a>),
+and the browser-session
+client the Owner’s scopes (<a href="setup.html#item-OWNER_SCOPES"><code>crate::OWNER_SCOPES</code></a>), the most any browser
+session may hold. This corrects stored rows that have drifted
+(registration time and any admin disable are preserved).</p>
+<p>Both are public with no redirect URIs. The host app’s client is allowed
+every grant type; the browser-session client none, since its tokens are
+minted only at <code>/oauth/sign-in</code> (a same-device session) and by the pairing
+page’s poll (a paired session), neither of them OAuth, so no OAuth flow
+can be run as it and <code>/oauth/token</code> never mints its token.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensure_essential_clients(
+    tx: &amp;mut impl ClientsTx,
+    host_app_client_scopes: &amp;[String],
+) -&gt; anyhow::Result&lt;()&gt; {
+    let wildflower_host_app_client = Client {
+        client_id: crate::WILDFLOWER_HOST_APP_CLIENT_ID.to_string(),
+        name: "Wildflower Host".to_string(),
+        kind: ClientKind::Public,
+        redirect_uris: vec![],
+        allowed_scopes: host_app_client_scopes.to_vec(),
+        allowed_grant_types: AllowedGrantType::ALL.to_vec(),
+        secret_hash: None,
+        registered_at: Utc::now(),
+        disabled_at: None,
+        registration_source: RegistrationSource::ServerDefined,
+        software_id: None,
+        initiate_login_uri: None,
+        logo_uri: None,
+        refresh_policy: HOST_APP_REFRESH_POLICY,
+    };
+    tx.upsert_client(&amp;wildflower_host_app_client)
+        .context("seed the host app's client")?;
+    let browser_session_client = Client {
+        client_id: crate::BROWSER_SESSION_CLIENT_ID.to_string(),
+        name: "Wildflower Browsers".to_string(),
+        kind: ClientKind::Public,
+        redirect_uris: vec![],
+        allowed_scopes: crate::owner_scopes(),
+        allowed_grant_types: vec![],
+        secret_hash: None,
+        registered_at: Utc::now(),
+        disabled_at: None,
+        registration_source: RegistrationSource::ServerDefined,
+        software_id: None,
+        initiate_login_uri: None,
+        logo_uri: None,
+        refresh_policy: BROWSER_SESSION_CLIENT_REFRESH_POLICY,
+    };
+    tx.upsert_client(&amp;browser_session_client)
+        .context("seed the browser-session client")?;
+    Ok(())
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L360-L401"><code>authorization-server-rust/src/seeding.rs</code> lines 360–401</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The host app’s client is seeded under
+<a href="setup.html#item-WILDFLOWER_HOST_APP_CLIENT_ID"><code>crate::WILDFLOWER_HOST_APP_CLIENT_ID</code></a> with the scopes threaded
+through <code>open_and_seed_store</code> (from <code>AuthorizationServerConfig</code>, which
+the live app sources from <code>tauri-shared-config.json</code>), NOT a hardcoded
+scope list: a regression that re-hardcodes the scopes here, letting
+them drift from the config, fails this test.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn seeds_the_host_app_s_client_with_the_configured_scopes() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let scopes = vec!["openid".to_string(), "fhirUser".to_string()];
+    let store = open_and_seed_store(pool, &amp;config_with(&amp;scopes)).expect("seed store");
+
+    let seeded = store
+        .read(|tx| tx.client_by_id(crate::WILDFLOWER_HOST_APP_CLIENT_ID))
+        .expect("query client")
+        .expect("the host app's client seeded under its constant id");
+    assert_eq!(seeded.name, "Wildflower Host");
+    assert_eq!(seeded.allowed_scopes, scopes);
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L437-L449"><code>authorization-server-rust/src/seeding.rs</code> lines 437–449</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>With the standalone defaults, the host app’s client may be granted
+<code>openid</code> alone: the Owner’s authority is not the host client’s.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn the_default_host_app_s_client_is_allowed_openid_only() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let store =
+        open_and_seed_store(pool, &amp;config_with(&amp;crate::default_host_app_client_scopes()))
+            .expect("seed store");
+
+    let seeded = store
+        .read(|tx| tx.client_by_id(crate::WILDFLOWER_HOST_APP_CLIENT_ID))
+        .expect("query client")
+        .expect("the host app's client seeded");
+    assert_eq!(seeded.allowed_scopes, vec!["openid".to_string()]);
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L533-L545"><code>authorization-server-rust/src/seeding.rs</code> lines 533–545</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The browser-session client is seeded as a public client with no redirect
+URIs and no grant type, allowed exactly the Owner’s scopes, whatever the
+host app’s client is allowed.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn seeds_the_browser_session_client_with_the_owner_s_scopes() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let store =
+        open_and_seed_store(pool, &amp;config_with(&amp;["openid".to_string()])).expect("seed store");
+
+    let seeded = store
+        .read(|tx| tx.client_by_id(crate::BROWSER_SESSION_CLIENT_ID))
+        .expect("query client")
+        .expect("the browser-session client seeded");
+    assert_eq!(seeded.kind, ClientKind::Public);
+    assert!(seeded.redirect_uris.is_empty());
+    assert!(seeded.allowed_grant_types.is_empty());
+    assert_eq!(seeded.allowed_scopes, crate::owner_scopes());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L551-L565"><code>authorization-server-rust/src/seeding.rs</code> lines 551–565</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="ensure_fhir_ui_client"><a class="header" href="#ensure_fhir_ui_client"><code>ensure_fhir_ui_client</code></a></h4>
+<p><strong>The FHIR server’s web UI signs its users in here</strong> with the authorization-code flow, so its client follows the server’s origin.</p>
+<div id="item-ensure_fhir_ui_client" class="item-anchor"></div>
+
+<p>The FHIR server UI’s client: a public client (PKCE, no secret) whose one
+redirect URI is <code>{server_origin}/ui/callback</code>, where <code>helios-ui</code> completes
+its sign-in, allowed <code>user/*.cruds</code> — the UI acts as the signed-in user
+across every resource type. Upserted on every boot, like
+<a href="#item-ensure_essential_clients"><code>ensure_essential_clients</code></a>, so it follows the server’s origin.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensure_fhir_ui_client(
+    tx: &amp;mut impl ClientsTx,
+    fhir_ui_client_id: &amp;str,
+    server_origin: &amp;Url,
+) -&gt; anyhow::Result&lt;()&gt; {
+    let client = Client {
+        client_id: fhir_ui_client_id.to_string(),
+        name: "FHIR server UI".to_string(),
+        kind: ClientKind::Public,
+        redirect_uris: vec![server_origin
+            .join("/ui/callback")
+            .context("build the UI's redirect URI")?],
+        allowed_scopes: vec![Scope::fhir_user_all(Permission::ALL).to_string()],
+        allowed_grant_types: vec![
+            AllowedGrantType::AuthorizationCode,
+            AllowedGrantType::RefreshToken,
+        ],
+        secret_hash: None,
+        registered_at: Utc::now(),
+        disabled_at: None,
+        registration_source: RegistrationSource::ServerDefined,
+        software_id: None,
+        initiate_login_uri: None,
+        logo_uri: None,
+        refresh_policy: FHIR_UI_REFRESH_POLICY,
+    };
+    tx.upsert_client(&amp;client)
+        .context("seed the FHIR server UI client")?;
+    Ok(())
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L296-L325"><code>authorization-server-rust/src/seeding.rs</code> lines 296–325</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The UI’s client is seeded under the configured id as a public client
+that may only return to this server’s <code>/ui/callback</code> and only ask for
+<code>user/*.cruds</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn seeds_the_fhir_ui_client_for_this_servers_origin() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let store =
+        open_and_seed_store(pool, &amp;config_with(&amp;["openid".to_string()])).expect("seed store");
+
+    let seeded = store
+        .read(|tx| tx.client_by_id("fhir-ui-client"))
+        .expect("query client")
+        .expect("the UI client is seeded under the configured id");
+    assert_eq!(
+        (
+            seeded.kind,
+            seeded.redirect_uris,
+            seeded.allowed_scopes,
+            seeded.secret_hash
+        ),
+        (
+            ClientKind::Public,
+            vec![url::Url::parse("https://hopper.relay.example/ui/callback").expect("url")],
+            vec!["user/*.cruds".to_string()],
+            None
+        )
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L847-L871"><code>authorization-server-rust/src/seeding.rs</code> lines 847–871</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The three clients seeding rewrites are server-defined, so a request is
+held to their registrations; the two it ensures, the Launcher’s and the
+Authorization app’s, are trusted on first use like every other client.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn the_clients_seeding_rewrites_are_server_defined() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let store =
+        open_and_seed_store(pool, &amp;config_with(&amp;crate::default_host_app_client_scopes()))
+            .expect("seed store");
+    let source_of = |client_id: &amp;str| {
+        store
+            .read(|tx| tx.client_by_id(client_id))
+            .expect("query client")
+            .map(|client| client.registration_source)
+    };
+    for client_id in [
+        crate::WILDFLOWER_HOST_APP_CLIENT_ID,
+        crate::BROWSER_SESSION_CLIENT_ID,
+        "fhir-ui-client",
+    ] {
+        assert_eq!(
+            source_of(client_id),
+            Some(RegistrationSource::ServerDefined),
+            "{client_id}"
+        );
+    }
+    for client_id in [
+        crate::LAUNCHER_CLIENT_ID,
+        crate::AUTHORIZATION_APP_CLIENT_ID,
+        "41525769337d543d1206bfcca47f2e99",
+    ] {
+        assert_eq!(
+            source_of(client_id),
+            Some(RegistrationSource::TrustedOnFirstUse),
+            "{client_id}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L455-L489"><code>authorization-server-rust/src/seeding.rs</code> lines 455–489</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="ensure_launcher_client"><a class="header" href="#ensure_launcher_client"><code>ensure_launcher_client</code></a></h4>
+<p><strong>The Owner’s way in from a browser is registered for the launcher the host opens.</strong> The client id and scopes are the launcher’s own, which a test reads out of its <code>src/sign-in.ts</code>.</p>
+<div id="item-ensure_launcher_client" class="item-anchor"></div>
+
+<p>Define the Launcher’s client (<a href="setup.html#item-LAUNCHER_CLIENT_ID"><code>crate::LAUNCHER_CLIENT_ID</code></a>) for the
+launcher the host opens at <code>launcher_url</code>: returning to that launcher’s
+root (<a href="#item-app_root_of"><code>app_root_of</code></a>), with <a href="#item-LAUNCHER_SCOPES"><code>LAUNCHER_SCOPES</code></a>. See
+<a href="#item-define_host_ensured_client"><code>define_host_ensured_client</code></a> for what happens to a stored row.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensure_launcher_client(tx: &amp;mut impl ClientsTx, launcher_url: &amp;Url) -&gt; anyhow::Result&lt;()&gt; {
+    define_host_ensured_client(
+        tx,
+        &amp;HostEnsuredRegistration {
+            client_id: crate::LAUNCHER_CLIENT_ID,
+            name: "Wildflower Launcher",
+            app_page: launcher_url,
+            scopes: LAUNCHER_SCOPES,
+            refresh_policy: LAUNCHER_REFRESH_POLICY,
+        },
+    )
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L146-L157"><code>authorization-server-rust/src/seeding.rs</code> lines 146–157</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>Where no row holds them, boot inserts the Launcher’s and the
+Authorization app’s clients, each returning to the folder of the app’s
+configured page, with its scopes and its refresh policy, trusted on
+first use.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensures_the_launcher_s_and_the_authorization_app_s_clients_where_no_row_holds_them() {
+    use diesel::RunQueryDsl as _;
+
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    SqliteGrantStore::new(pool.clone()).expect("migrate");
+    diesel::sql_query(format!(
+        "DELETE FROM clients WHERE client_id IN ('{}', '{}')",
+        crate::LAUNCHER_CLIENT_ID,
+        crate::AUTHORIZATION_APP_CLIENT_ID
+    ))
+    .execute(&amp;mut pool.get().expect("a connection"))
+    .expect("delete the migration-seeded rows");
+    let config = AuthorizationServerConfig {
+        launcher_url: Url::parse("https://launcher.wildflowerhealth.io/pr-7/?theme=dark")
+            .expect("url"),
+        authorization_url: Url::parse(
+            "https://manage.example/team/authorization/index.html?iss=x",
+        )
+        .expect("url"),
+        ..config_with(&amp;crate::default_host_app_client_scopes())
+    };
+    let store = open_and_seed_store(pool, &amp;config).expect("seed store");
+    let stored = |client_id: &amp;str| {
+        store
+            .read(|tx| tx.client_by_id(client_id))
+            .expect("query client")
+            .expect("ensured at boot")
+    };
+
+    let launcher = stored(crate::LAUNCHER_CLIENT_ID);
+    assert_eq!(
+        launcher,
+        Client {
+            client_id: crate::LAUNCHER_CLIENT_ID.to_owned(),
+            name: "Wildflower Launcher".to_owned(),
+            kind: ClientKind::Public,
+            redirect_uris: vec![
+                Url::parse("https://launcher.wildflowerhealth.io/pr-7/").expect("url")
+            ],
+            allowed_scopes: LAUNCHER_SCOPES.iter().map(|s| (*s).to_owned()).collect(),
+            allowed_grant_types: vec![
+                AllowedGrantType::AuthorizationCode,
+                AllowedGrantType::RefreshToken,
+            ],
+            secret_hash: None,
+            registered_at: launcher.registered_at,
+            disabled_at: None,
+            registration_source: RegistrationSource::TrustedOnFirstUse,
+            software_id: None,
+            initiate_login_uri: None,
+            logo_uri: None,
+            refresh_policy: LAUNCHER_REFRESH_POLICY,
+        }
+    );
+    let authorization_app = stored(crate::AUTHORIZATION_APP_CLIENT_ID);
+    assert_eq!(
+        authorization_app,
+        Client {
+            client_id: crate::AUTHORIZATION_APP_CLIENT_ID.to_owned(),
+            name: "Wildflower Authorization".to_owned(),
+            redirect_uris: vec![
+                Url::parse("https://manage.example/team/authorization/").expect("url")
+            ],
+            allowed_scopes: AUTHORIZATION_APP_SCOPES
+                .iter()
+                .map(|s| (*s).to_owned())
+                .collect(),
+            registered_at: authorization_app.registered_at,
+            refresh_policy: AUTHORIZATION_APP_REFRESH_POLICY,
+            ..launcher
+        }
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L620-L693"><code>authorization-server-rust/src/seeding.rs</code> lines 620–693</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The Launcher’s client id and scopes are exactly what the launcher’s
+<code>src/sign-in.ts</code> signs in as and asks for, and the Authorization app’s
+are exactly what its <code>src/config.ts</code> does: each file is the one place
+its app writes them, so neither the boot path nor the migration-seeded
+rows (held to the same constants in <code>db/clients.rs</code>) can drift from
+the app unnoticed.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn the_ensured_clients_are_the_ones_the_apps_sign_in_as() {
+    const LAUNCHER_SIGN_IN_TS: &amp;str = include_str!(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../../../../apps/launcher/launcher-web/src/sign-in.ts"
+    ));
+    const AUTHORIZATION_WEB_CONFIG_TS: &amp;str = include_str!(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../../../../apps/authorization/authorization-web/src/config.ts"
+    ));
+    for (file, declaration) in [
+        (
+            LAUNCHER_SIGN_IN_TS,
+            format!("const CLIENT_ID = '{}'", crate::LAUNCHER_CLIENT_ID),
+        ),
+        (
+            LAUNCHER_SIGN_IN_TS,
+            format!("const LAUNCHER_SCOPE = '{}'", LAUNCHER_SCOPES.join(" ")),
+        ),
+        (
+            AUTHORIZATION_WEB_CONFIG_TS,
+            format!(
+                "const AUTHORIZATION_CLIENT_ID = '{}'",
+                crate::AUTHORIZATION_APP_CLIENT_ID
+            ),
+        ),
+        // The formatter breaks this declaration after `=`.
+        (
+            AUTHORIZATION_WEB_CONFIG_TS,
+            format!(
+                "const AUTHORIZATION_SCOPE =\n  '{}'",
+                AUTHORIZATION_APP_SCOPES.join(" ")
+            ),
+        ),
+    ] {
+        assert!(
+            file.contains(&amp;declaration),
+            "the app must declare {declaration}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L574-L613"><code>authorization-server-rust/src/seeding.rs</code> lines 574–613</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-LAUNCHER_SCOPES" class="item-anchor"></div>
+
+<p>The Launcher’s client’s scopes: exactly <code>LAUNCHER_SCOPE</code> in
+<code>apps/launcher/launcher-web/src/sign-in.ts</code>, whose comment traces each to
+the calls that need it, and the set migration <code>0032</code> narrows the seeded
+row to. A test reads that file and pins all three together. The client is
+trusted on first use, so the request is what bounds it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const LAUNCHER_SCOPES: &amp;[&amp;str] = &amp;[
+    "launch",
+    "launch/patient",
+    "wildflower/launch",
+    "system/*.cruds",
+    "wildflower/*.cruds",
+];
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L81-L87"><code>authorization-server-rust/src/seeding.rs</code> lines 81–87</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="ensure_authorization_app_client"><a class="header" href="#ensure_authorization_app_client"><code>ensure_authorization_app_client</code></a></h4>
+<div id="item-ensure_authorization_app_client" class="item-anchor"></div>
+
+<p>Define the Authorization app’s client
+(<a href="setup.html#item-AUTHORIZATION_APP_CLIENT_ID"><code>crate::AUTHORIZATION_APP_CLIENT_ID</code></a>) for the app the host opens at
+<code>authorization_url</code>, as <a href="#item-ensure_launcher_client"><code>ensure_launcher_client</code></a> does the Launcher’s,
+with <a href="#item-AUTHORIZATION_APP_SCOPES"><code>AUTHORIZATION_APP_SCOPES</code></a>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensure_authorization_app_client(
+    tx: &amp;mut impl ClientsTx,
+    authorization_url: &amp;Url,
+) -&gt; anyhow::Result&lt;()&gt; {
+    define_host_ensured_client(
+        tx,
+        &amp;HostEnsuredRegistration {
+            client_id: crate::AUTHORIZATION_APP_CLIENT_ID,
+            name: "Wildflower Authorization",
+            app_page: authorization_url,
+            scopes: AUTHORIZATION_APP_SCOPES,
+            refresh_policy: AUTHORIZATION_APP_REFRESH_POLICY,
+        },
+    )
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L163-L177"><code>authorization-server-rust/src/seeding.rs</code> lines 163–177</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-AUTHORIZATION_APP_SCOPES" class="item-anchor"></div>
+
+<p>The Authorization app’s client’s scopes: exactly <code>AUTHORIZATION_SCOPE</code> in
+<code>apps/authorization/authorization-web/src/config.ts</code>, and the set
+migration <code>0041</code> widens the seeded row to. A test reads that file and pins
+all three together.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const AUTHORIZATION_APP_SCOPES: &amp;[&amp;str] = &amp;[
+    "openid",
+    "wildflower/Grant.rd",
+    "wildflower/Client.ru",
+    "wildflower/Token.d",
+    "wildflower/BrowserSession.rd",
+];
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L93-L99"><code>authorization-server-rust/src/seeding.rs</code> lines 93–99</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="hostensuredregistration"><a class="header" href="#hostensuredregistration"><code>HostEnsuredRegistration</code></a></h4>
+<div id="item-HostEnsuredRegistration" class="item-anchor"></div>
+
+<p>The registration the host defines for one of the apps it ensures (see
+<code>domain::host_ensured_client</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>struct HostEnsuredRegistration&lt;'a&gt; {
+    /// The id the app compiles in.
+    client_id: &amp;'a str,
+    /// What the consent card calls the app, for a row boot inserts.
+    name: &amp;'a str,
+    /// The page the host opens the app at, from the server's record.
+    app_page: &amp;'a Url,
+    /// Exactly what the app asks for.
+    scopes: &amp;'a [&amp;'a str],
+    /// The policy a row boot inserts starts with.
+    refresh_policy: RefreshPolicy,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L181-L192"><code>authorization-server-rust/src/seeding.rs</code> lines 181–192</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-HostEnsuredRegistration--client" class="item-anchor"></div>
+
+<p>The client as boot inserts it: public, returning only to the app’s
+root, allowed exactly its scopes and the authorization-code and
+refresh grants, and trusted on first use, so a copy of the app served
+elsewhere still reaches the Owner with a warning until the next boot.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn client(&amp;self) -&gt; Client {
+    Client {
+        client_id: self.client_id.to_owned(),
+        name: self.name.to_owned(),
+        kind: ClientKind::Public,
+        redirect_uris: vec![app_root_of(self.app_page)],
+        allowed_scopes: self.scopes.iter().map(|s| (*s).to_owned()).collect(),
+        allowed_grant_types: vec![
+            AllowedGrantType::AuthorizationCode,
+            AllowedGrantType::RefreshToken,
+        ],
+        secret_hash: None,
+        registered_at: Utc::now(),
+        disabled_at: None,
+        registration_source: RegistrationSource::TrustedOnFirstUse,
+        software_id: None,
+        initiate_login_uri: None,
+        logo_uri: None,
+        refresh_policy: self.refresh_policy,
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L199-L219"><code>authorization-server-rust/src/seeding.rs</code> lines 199–219</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="app_root_of"><a class="header" href="#app_root_of"><code>app_root_of</code></a></h4>
+<p><strong>The redirect is the one the app will present.</strong> Each app returns from its sign-in to the folder of the page it was opened at, so the redirect is the configured page’s path up to its last <code>/</code>, without query or fragment. A page named without a trailing slash (<code>https://apps.example/launcher</code>) is in the origin’s root folder, so its redirect is <code>https://apps.example/</code>; a page naming a file (<code>…/launcher/index.html</code>) is in <code>…/launcher/</code>. A web server that answers the slash-less address by redirecting the browser to <code>…/launcher/</code> leaves the app presenting <code>…/launcher/</code> instead, which reaches the Owner with the warning: configure the address the browser ends up at. The table both this and the launcher’s own sign-in are tested against is <code>tests/fixtures/app-roots.json</code>.</p>
+<div id="item-app_root_of" class="item-anchor"></div>
+
+<p>The redirect an app served at <code>app_page</code> presents: the folder of its
+path, up to and including the last <code>/</code>, with no query or fragment. Each
+app returns from its sign-in to <code>redirectUriForRoute(href, '/', basenameOf(location.pathname))</code>, which is that folder; a test holds the
+two to one table of URLs. So <code>…/pr-7/?theme=dark</code> is <code>…/pr-7/</code>,
+<code>…/launcher/index.html</code> is <code>…/launcher/</code>, and <code>…/launcher</code>, with no
+trailing slash, is the origin’s root.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn app_root_of(app_page: &amp;Url) -&gt; Url {
+    let mut root = app_page.clone();
+    root.set_query(None);
+    root.set_fragment(None);
+    let folder_end = root
+        .path()
+        .rfind('/')
+        .map_or(0, |last_slash| last_slash + 1);
+    let folder = root.path()[..folder_end].to_owned();
+    root.set_path(&amp;folder);
+    root
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L229-L240"><code>authorization-server-rust/src/seeding.rs</code> lines 229–240</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The redirect boot registers for an app’s page is the one the app
+presents there. The table is shared with the launcher’s
+<code>src/sign-in-root.test.ts</code>, which holds the launcher’s own sign-in to
+it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn an_app_s_root_is_the_redirect_it_presents() {
+    struct AppRoot {
+        page: Url,
+        root: Url,
+    }
+    const APP_ROOTS_JSON: &amp;str = include_str!(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/tests/fixtures/app-roots.json"
+    ));
+    let app_roots: Vec&lt;AppRoot&gt; = serde_json::from_str(APP_ROOTS_JSON).expect("the table");
+    assert!(!app_roots.is_empty());
+    for AppRoot { page, root } in app_roots {
+        assert_eq!(app_root_of(&amp;page), root, "{page}");
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L700-L715"><code>authorization-server-rust/src/seeding.rs</code> lines 700–715</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="define_host_ensured_client"><a class="header" href="#define_host_ensured_client"><code>define_host_ensured_client</code></a></h4>
+<p><strong>Every boot puts each registration back to exactly what the host defines.</strong> A redirect the Owner approved for a copy of the app served elsewhere, a scope an approval added, and a launcher the host was configured with before are dropped, so a mistaken approval under the app’s trusted name lasts only until the server next starts. A disable is cleared. A standing grant for a dropped redirect stays, but it can’t bring the redirect back: a request to an unregistered redirect never takes the fast path (<a href="../authority/standing-grant.html"><code>GrantCoverage::resolve</code></a>), so it goes to the Owner with the warning again. A build whose constants ask for more scopes widens the row at its first boot, with no approval: the app is the server’s own.</p>
+<div id="item-define_host_ensured_client" class="item-anchor"></div>
+
+<p>Insert <code>registration</code>’s client when no row holds its id. Otherwise set
+the stored row’s registration to exactly it, whatever was stored:
+redirect URIs, scopes, grant types, kind, secret and registration source.
+What the Owner approved for the row since the last boot (a preview’s
+redirect) or any other launcher the host was configured with is
+dropped. The row is enabled again if it was disabled. Its name,
+registration time, <code>software_id</code>, launch address and logo are kept, and so
+is its refresh policy, which only the Owner changes, except that a row
+given its first <code>wildflower/</code> scope here is tightened as an approval’s
+widening would be (<a href="../domain/client.html#item-RefreshPolicy--after_widening"><code>RefreshPolicy::after_widening</code></a>). Nothing is written
+when the row already matches.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn define_host_ensured_client(
+    tx: &amp;mut impl ClientsTx,
+    registration: &amp;HostEnsuredRegistration&lt;'_&gt;,
+) -&gt; anyhow::Result&lt;()&gt; {
+    let defined = registration.client();
+    let Some(stored) = tx
+        .client_by_id(&amp;defined.client_id)
+        .context("read the client")?
+    else {
+        return tx.upsert_client(&amp;defined).context("insert the client");
+    };
+    let row = Client {
+        name: stored.name.clone(),
+        registered_at: stored.registered_at,
+        disabled_at: None,
+        software_id: stored.software_id.clone(),
+        initiate_login_uri: stored.initiate_login_uri.clone(),
+        logo_uri: stored.logo_uri.clone(),
+        refresh_policy: stored
+            .refresh_policy
+            .after_widening(&amp;stored.allowed_scopes, &amp;defined.allowed_scopes),
+        ..defined
+    };
+    if row == stored {
+        return Ok(());
+    }
+    tx.upsert_client(&amp;row).context("define the client")?;
+    if stored.disabled_at.is_some() {
+        tx.set_client_disabled(&amp;row.client_id, None)
+            .context("enable the client")?;
+    }
+    if row.refresh_policy != stored.refresh_policy {
+        tx.set_client_refresh_policy(&amp;row.client_id, &amp;row.refresh_policy)
+            .context("tighten the client's refresh policy")?;
+    }
+    Ok(())
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L253-L289"><code>authorization-server-rust/src/seeding.rs</code> lines 253–289</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>Where a row holds the Launcher’s client, every boot sets its
+registration to exactly the configured launcher’s: what the Owner
+approved since (a preview’s redirect, another scope) and the redirects
+of a launcher configured before are gone, a disable is cleared, and
+the name, registration time and <code>software_id</code> are kept.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn every_boot_defines_the_launcher_s_registration() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let migrated = SqliteGrantStore::new(pool.clone())
+        .expect("migrate")
+        .read(|tx| tx.client_by_id(crate::LAUNCHER_CLIENT_ID))
+        .expect("query client")
+        .expect("the migrations seed the launcher's client");
+    let launcher_at = |launcher_url: &amp;str| AuthorizationServerConfig {
+        launcher_url: Url::parse(launcher_url).expect("url"),
+        ..config_with(&amp;crate::default_host_app_client_scopes())
+    };
+    let seed_and_read = |config: &amp;AuthorizationServerConfig| {
+        open_and_seed_store(pool.clone(), config)
+            .expect("seed store")
+            .read(|tx| tx.client_by_id(crate::LAUNCHER_CLIENT_ID))
+            .expect("query client")
+            .expect("ensured at boot")
+    };
+    let defined_for = |root: &amp;str| Client {
+        redirect_uris: vec![Url::parse(root).expect("url")],
+        ..migrated.clone()
+    };
+
+    let first = seed_and_read(&amp;launcher_at("https://apps.example/launcher/?theme=dark"));
+    assert_eq!(first, defined_for("https://apps.example/launcher/"));
+
+    let logo_uri = Url::parse("https://apps.example/logo.png").expect("url");
+    let store = SqliteGrantStore::new(pool.clone()).expect("open grant store");
+    store
+        .write(|tx| {
+            tx.upsert_client(&amp;Client {
+                redirect_uris: [
+                    first.redirect_uris.clone(),
+                    vec![Url::parse("https://apps.example/launcher/pr-7/").expect("url")],
+                ]
+                .concat(),
+                allowed_scopes: [first.allowed_scopes.clone(), vec!["openid".to_owned()]]
+                    .concat(),
+                ..first.clone()
+            })?;
+            tx.set_client_disabled(crate::LAUNCHER_CLIENT_ID, Some(Utc::now()))?;
+            tx.set_client_description(&amp;Client {
+                software_id: Some("launcher-entry".to_owned()),
+                logo_uri: Some(logo_uri.clone()),
+                ..first.clone()
+            })
+        })
+        .expect("the Owner approves a preview, and the row is disabled");
+    assert_eq!(
+        seed_and_read(&amp;launcher_at("https://apps.example/launcher/")),
+        Client {
+            software_id: Some("launcher-entry".to_owned()),
+            logo_uri: Some(logo_uri.clone()),
+            ..defined_for("https://apps.example/launcher/")
+        },
+        "a later boot drops the preview and the scope, and enables the row"
+    );
+
+    assert_eq!(
+        seed_and_read(&amp;launcher_at("https://other.example/")),
+        Client {
+            software_id: Some("launcher-entry".to_owned()),
+            logo_uri: Some(logo_uri.clone()),
+            ..defined_for("https://other.example/")
+        },
+        "another launcher replaces the first"
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L723-L791"><code>authorization-server-rust/src/seeding.rs</code> lines 723–791</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>A row boot gives its first <code>wildflower/</code> scope gets the tighter
+refresh policy an approval’s widening would: a week unused, outliving
+the browser session, becomes two hours, ending with it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensuring_a_first_wildflower_scope_tightens_the_refresh_policy() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let store = SqliteGrantStore::new(pool.clone()).expect("migrate");
+    let narrowed = Client {
+        allowed_scopes: vec!["openid".to_owned()],
+        ..store
+            .read(|tx| tx.client_by_id(crate::AUTHORIZATION_APP_CLIENT_ID))
+            .expect("query client")
+            .expect("the migrations seed the Authorization app's client")
+    };
+    let lax_policy = RefreshPolicy {
+        idle_ttl: Some(Duration::days(7)),
+        max_ttl: None,
+        ends_with_browser_session: false,
+    };
+    store
+        .write(|tx| {
+            tx.upsert_client(&amp;narrowed)?;
+            tx.set_client_refresh_policy(crate::AUTHORIZATION_APP_CLIENT_ID, &amp;lax_policy)
+        })
+        .expect("narrow the row by hand");
+
+    let reseeded =
+        open_and_seed_store(pool, &amp;config_with(&amp;crate::default_host_app_client_scopes()))
+            .expect("seed store")
+            .read(|tx| tx.client_by_id(crate::AUTHORIZATION_APP_CLIENT_ID))
+            .expect("query client")
+            .expect("ensured at boot");
+    assert_eq!(
+        reseeded.refresh_policy,
+        RefreshPolicy {
+            idle_ttl: Some(Duration::hours(2)),
+            max_ttl: None,
+            ends_with_browser_session: true,
+        },
+        "the policy a client trusted on first use with a `wildflower/` scope starts with"
+    );
+    assert!(reseeded.allows_scopes(
+        &amp;AUTHORIZATION_APP_SCOPES
+            .iter()
+            .map(|s| (*s).to_owned())
+            .collect::&lt;Vec&lt;_&gt;&gt;()
+    ));
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L797-L841"><code>authorization-server-rust/src/seeding.rs</code> lines 797–841</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h4 id="the-refresh-policies-seeding-inserts"><a class="header" href="#the-refresh-policies-seeding-inserts">The refresh policies seeding inserts</a></h4>
+<p>Migration <code>0050</code> seeds the same policies for these clients where their rows already exist; <a href="../persistence/sqlite-grant-store.html#item-tests--an_install_already_at_0049_gives_every_client_a_refresh_policy"><code>an_install_already_at_0049_gives_every_client_a_refresh_policy</code></a> holds the two together.</p>
+<div id="item-HOST_APP_REFRESH_POLICY" class="item-anchor"></div>
+
+<p>The host app’s client: a device paired once, so tied to no browser session
+and with no idle limit; only the ceiling ends its families.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const HOST_APP_REFRESH_POLICY: RefreshPolicy = RefreshPolicy {
+    idle_ttl: None,
+    max_ttl: None,
+    ends_with_browser_session: false,
+};
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L35-L39"><code>authorization-server-rust/src/seeding.rs</code> lines 35–39</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>Seeding inserts each client it owns with that client’s refresh
+policy, and a later boot keeps a policy the Owner changed since.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn seeding_inserts_each_owned_client_s_refresh_policy_and_keeps_the_owner_s() {
+    let pool =
+        wildflowerhealthio_persistence::open_in_memory_pool().expect("open in-memory pool");
+    let config = config_with(&amp;crate::default_host_app_client_scopes());
+    let seed = || open_and_seed_store(pool.clone(), &amp;config).expect("seed store");
+    let store = seed();
+    let policy_of = |store: &amp;SqliteGrantStore, client_id: &amp;str| {
+        store
+            .read(|tx| tx.client_by_id(client_id))
+            .expect("query client")
+            .map(|client| client.refresh_policy)
+    };
+    assert_eq!(
+        policy_of(&amp;store, crate::WILDFLOWER_HOST_APP_CLIENT_ID),
+        Some(HOST_APP_REFRESH_POLICY)
+    );
+    assert_eq!(
+        policy_of(&amp;store, crate::BROWSER_SESSION_CLIENT_ID),
+        Some(BROWSER_SESSION_CLIENT_REFRESH_POLICY)
+    );
+    assert_eq!(
+        policy_of(&amp;store, "fhir-ui-client"),
+        Some(FHIR_UI_REFRESH_POLICY)
+    );
+
+    let owner_s_policy = RefreshPolicy {
+        idle_ttl: Some(Duration::minutes(15)),
+        ..FHIR_UI_REFRESH_POLICY
+    };
+    assert!(store
+        .write(|tx| tx.set_client_refresh_policy("fhir-ui-client", &amp;owner_s_policy))
+        .expect("set the policy"));
+    let reseeded = seed();
+    assert_eq!(policy_of(&amp;reseeded, "fhir-ui-client"), Some(owner_s_policy));
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L494-L528"><code>authorization-server-rust/src/seeding.rs</code> lines 494–528</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-BROWSER_SESSION_CLIENT_REFRESH_POLICY" class="item-anchor"></div>
+
+<p>The browser-session client: its tokens are minted at sign-in and pairing,
+never refreshed, so its policy only says that nothing it holds outlives
+the browser session.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const BROWSER_SESSION_CLIENT_REFRESH_POLICY: RefreshPolicy = RefreshPolicy {
+    idle_ttl: None,
+    max_ttl: None,
+    ends_with_browser_session: true,
+};
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L44-L48"><code>authorization-server-rust/src/seeding.rs</code> lines 44–48</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-FHIR_UI_REFRESH_POLICY" class="item-anchor"></div>
+
+<p>The FHIR server UI’s client: like the Launcher, it ends with the browser
+session that signed it in and lasts two hours unused.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const FHIR_UI_REFRESH_POLICY: RefreshPolicy = RefreshPolicy {
+    idle_ttl: Some(Duration::hours(2)),
+    max_ttl: None,
+    ends_with_browser_session: true,
+};
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L52-L56"><code>authorization-server-rust/src/seeding.rs</code> lines 52–56</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-LAUNCHER_REFRESH_POLICY" class="item-anchor"></div>
+
+<p>The Launcher’s client: it ends with the browser session that signed it in
+and lasts two hours unused, the policy migration <code>0050</code> gives its seeded
+row.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const LAUNCHER_REFRESH_POLICY: RefreshPolicy = RefreshPolicy {
+    idle_ttl: Some(Duration::hours(2)),
+    max_ttl: None,
+    ends_with_browser_session: true,
+};
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L61-L65"><code>authorization-server-rust/src/seeding.rs</code> lines 61–65</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-AUTHORIZATION_APP_REFRESH_POLICY" class="item-anchor"></div>
+
+<p>The Authorization app’s client: it ends with the browser session that
+signed it in and lasts half an hour unused, the policy migration <code>0050</code>
+gives its seeded row.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) const AUTHORIZATION_APP_REFRESH_POLICY: RefreshPolicy = RefreshPolicy {
+    idle_ttl: Some(Duration::minutes(30)),
+    max_ttl: None,
+    ends_with_browser_session: true,
+};
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/960b7fb12505f723f2df93970340750f8611eee7/apps/host/wildflower-server/authorization-server-rust/src/seeding.rs#L70-L74"><code>authorization-server-rust/src/seeding.rs</code> lines 70–74</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../authorization-server/assembly/ports-and-adapters.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../../authorization-server/persistence.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../authorization-server/assembly/ports-and-adapters.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../../authorization-server/persistence.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../../mark-09e88c2c.min.js"></script>
+        <script src="../../searcher-09f2665d.js"></script>
+
+        <script src="../../clipboard-1626706a.min.js"></script>
+        <script src="../../highlight-abc7f01d.js"></script>
+        <script src="../../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="../../assets/mermaid-init-5ac7ee47.js"></script>
+
+
+
+    </div>
+    </body>
+</html>

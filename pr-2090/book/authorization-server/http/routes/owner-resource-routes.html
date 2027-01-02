@@ -1,0 +1,1332 @@
+<!DOCTYPE HTML>
+<html lang="en" class="navy sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Owner Resource Routes - Wildflower, Read in Order</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="The Wildflower code, read in domain order: chapters of prose with the source they explain.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../../../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../../../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../../../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../../../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../../../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../../../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../../../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../../../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../../../assets/book-fa5a599e.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../../";
+            const default_light_theme = "navy";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../../../searchindex-24aa05ae.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../../toc-8bbbedde.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('navy')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Wildflower, Read in Order</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/wildflowerhealthio/Wildflower" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <!-- markdownlint-disable-file first-line-heading -->
+<h1 id="owner-resource-routes"><a class="header" href="#owner-resource-routes">Owner Resource Routes</a></h1>
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/mod.rs"><code>authorization-server-rust/src/http/routes/grants/mod.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/list_all.rs"><code>authorization-server-rust/src/http/routes/grants/list_all.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/get_by_id.rs"><code>authorization-server-rust/src/http/routes/grants/get_by_id.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/revoke_by_id.rs"><code>authorization-server-rust/src/http/routes/grants/revoke_by_id.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/mod.rs"><code>authorization-server-rust/src/http/routes/clients/mod.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/list_all.rs"><code>authorization-server-rust/src/http/routes/clients/list_all.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/mod.rs"><code>authorization-server-rust/src/http/routes/register/mod.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs"><code>authorization-server-rust/src/http/routes/register/create.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/get_by_id.rs"><code>authorization-server-rust/src/http/routes/register/get_by_id.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/delete_by_id.rs"><code>authorization-server-rust/src/http/routes/register/delete_by_id.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/mod.rs"><code>authorization-server-rust/src/http/routes/browser_sessions/mod.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/list_all.rs"><code>authorization-server-rust/src/http/routes/browser_sessions/list_all.rs</code></a></p>
+
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/revoke_by_id.rs"><code>authorization-server-rust/src/http/routes/browser_sessions/revoke_by_id.rs</code></a></p>
+
+<p>These routes are the Owner’s view of what they have let in, and the switches to take it back: <strong>the standing grants</strong> apps hold, <strong>the apps</strong> themselves, and <strong>the browsers</strong> the server has signed in. The Owner’s access-management screens call them with the Owner’s token, and the launcher registers and deletes an app’s client through the registration routes with its own.</p>
+<p>They live under <code>/authorization</code>, behind <a href="../middleware.html#item-require_valid_session"><code>require_valid_session</code></a>, and are uncached. Each handler takes its capability through <code>Scoped&lt;…&gt;</code>, which needs <strong>one scope per resource and permission</strong>: <code>wildflower/Grant.r</code> and <code>.d</code>, <code>wildflower/Client.c</code>, <code>.r</code>, <code>.u</code> and <code>.d</code>, <code>wildflower/BrowserSession.r</code> and <code>.d</code>. A token without it gets a <code>403</code> naming the missing scope, before the handler runs. The Owner’s scopes cover every one of them. The capability is the only way to the store, so the scope can’t be skipped.</p>
+<h2 id="httproutesgrants"><a class="header" href="#httproutesgrants"><code>http::routes::grants</code></a></h2>
+<div id="item-grants" class="item-anchor"></div>
+
+<p>Owner-scoped <code>/grants</code> management routes — list, fetch, and revoke standing
+client grants. One module per route handler (<code>list_all</code>, <code>get_by_id</code>,
+<code>revoke_by_id</code>), each a documented handler; <code>openapi_router()</code> is the only
+path table. The two methods on <code>/grants/{id}</code> (GET + DELETE) are merged here
+onto the shared path.</p>
+<h3 id="openapi_router"><a class="header" href="#openapi_router"><code>openapi_router</code></a></h3>
+<div id="item-grants--openapi_router" class="item-anchor"></div>
+
+<p>The <code>/grants</code> route table, as an <code>OpenApiRouter</code> so the spec is collected
+from the routes that serve traffic: <code>GET /grants</code> lists, and
+<code>/grants/{id}</code> answers both <code>GET</code> and <code>DELETE</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) fn openapi_router() -&gt; OpenApiRouter&lt;Arc&lt;AuthorizationServerState&gt;&gt; {
+    OpenApiRouter::new()
+        .routes(routes!(list_all::handle_list_grants))
+        .routes(routes!(
+            get_by_id::handle_get_grant,
+            revoke_by_id::handle_revoke_grant
+        ))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/mod.rs#L24-L31"><code>authorization-server-rust/src/http/routes/grants/mod.rs</code> lines 24–31</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="list_all"><a class="header" href="#list_all"><code>list_all</code></a></h3>
+<p>The handler reads through the <a href="../../capabilities/access/grants.html">grants reader</a>’s <a href="../../capabilities/access/grants.html#item-GrantsReader--list"><code>list</code></a>.</p>
+<div id="item-handle_list_grants" class="item-anchor"></div>
+
+<p><code>GET /authorization/grants</code> — every standing grant, of both kinds, in the
+order they were granted: what each app or device has been allowed and
+keeps. Acquired through <a href="../../assembly/access-bindings.html#item-LiveGrantsReader"><code>LiveGrantsReader</code></a> (scope <code>wildflower/Grant.r</code>):
+the read capability <em>is</em> the extractor, so the scope check can’t be
+skipped.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_list_grants(
+    grants: Scoped&lt;LiveGrantsReader&gt;,
+) -&gt; Result&lt;impl IntoResponse, AuthorizationServerError&gt; {
+    Ok(Json(grants.list()?))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/list_all.rs#L26-L30"><code>authorization-server-rust/src/http/routes/grants/list_all.rs</code> lines 26–30</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="get_by_id"><a class="header" href="#get_by_id"><code>get_by_id</code></a></h3>
+<p>The handler reads through <a href="../../capabilities/access/grants.html#item-GrantsReader--get"><code>get</code></a>.</p>
+<div id="item-handle_get_grant" class="item-anchor"></div>
+
+<p><code>GET /authorization/grants/{id}</code> — one standing grant, or <code>404</code> when no
+grant has the id. Through <code>Scoped&lt;LiveGrantsReader&gt;</code>
+(<code>wildflower/Grant.r</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_get_grant(
+    grants: Scoped&lt;LiveGrantsReader&gt;,
+    Path(id): Path&lt;String&gt;,
+) -&gt; Result&lt;impl IntoResponse, AuthorizationServerError&gt; {
+    Ok(Json(grants.get(&amp;id)?))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/get_by_id.rs#L28-L33"><code>authorization-server-rust/src/http/routes/grants/get_by_id.rs</code> lines 28–33</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="revoke_by_id"><a class="header" href="#revoke_by_id"><code>revoke_by_id</code></a></h3>
+<p><strong>Revoking a grant takes back everything it let the app hold.</strong> The <a href="../../capabilities/access/grants.html">grants revoker</a>’s <a href="../../capabilities/access/grants.html#item-GrantsRevoker--revoke"><code>revoke</code></a> owns the cascade: the grant is deleted, the app’s refresh-token families are expired, and its revocation epoch moves to now, so its live access tokens die too. It needs <code>wildflower/Grant.d</code> alone, not <code>wildflower/Token.d</code>.</p>
+<div id="item-handle_revoke_grant" class="item-anchor"></div>
+
+<p><code>DELETE /authorization/grants/{id}</code> — revoke a grant, expire the
+refresh-token families minted under its client, and bump the client’s
+revocation epoch so any still-live <em>access</em> tokens die too — no
+<code>offline_access</code> client (or a leaked live bearer) outlives the revocation.
+Acquired through <a href="../../assembly/access-bindings.html#item-LiveGrantsRevoker"><code>LiveGrantsRevoker</code></a> (scope <code>wildflower/Grant.d</code>), which
+owns the whole cascade, so it doesn’t also take <code>wildflower/Token.d</code>.
+<code>204 No Content</code>, or <code>404</code> when no grant has the id.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_revoke_grant(
+    grants: Scoped&lt;LiveGrantsRevoker&gt;,
+    Path(id): Path&lt;String&gt;,
+) -&gt; Result&lt;StatusCode, AuthorizationServerError&gt; {
+    grants.revoke(&amp;id, Utc::now())?;
+    Ok(StatusCode::NO_CONTENT)
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/grants/revoke_by_id.rs#L31-L37"><code>authorization-server-rust/src/http/routes/grants/revoke_by_id.rs</code> lines 31–37</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The <a href="../../integration-tests/smoke.html">Smoke</a>, <a href="../../integration-tests/grant-flows.html">Grant Flows</a>, <a href="../../integration-tests/revocation.html">Revocation</a>, <a href="../../integration-tests/device-code.html">Device Code</a> and <a href="../../integration-tests/scope-gating.html">Scope Gating</a> tests hold these routes to listing, a <code>404</code> for an unknown id, the revocation cascade, and the read and delete scopes.</p>
+<h2 id="httproutesclients"><a class="header" href="#httproutesclients"><code>http::routes::clients</code></a></h2>
+<div id="item-clients" class="item-anchor"></div>
+
+<p>Owner-scoped <code>/clients</code> management routes — list registered OAuth clients
+and <code>PATCH</code> one’s <code>disabledAt</code> to disable or re-enable it. One module per
+route handler (<code>list_all</code>, <code>update_by_id</code>); <code>openapi_router()</code> is the only
+path table.</p>
+<p>Like the rest of <code>/authorization</code>, these routes are built as an
+<code>OpenApiRouter</code> so the committed OpenAPI snapshot covers them, and the TS
+drift test against <code>authorization-core</code> compares them. <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/lib.rs#L23"><code>crate::http</code></a>
+splits it — the axum half is mounted under <code>/authorization</code> behind the
+session gate, the spec half is nested under <code>/authorization</code> in the
+documented surface.</p>
+<h3 id="openapi_router-1"><a class="header" href="#openapi_router-1"><code>openapi_router</code></a></h3>
+<div id="item-clients--openapi_router" class="item-anchor"></div>
+
+<p>The <code>/clients</code> route table, as an <code>OpenApiRouter</code> so the spec is collected
+from the routes that serve traffic.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) fn openapi_router() -&gt; OpenApiRouter&lt;Arc&lt;AuthorizationServerState&gt;&gt; {
+    OpenApiRouter::new()
+        .routes(routes!(list_all::handle_list_clients))
+        .routes(routes!(update_by_id::handle_update_client))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/mod.rs#L28-L32"><code>authorization-server-rust/src/http/routes/clients/mod.rs</code> lines 28–32</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="list_all-1"><a class="header" href="#list_all-1"><code>list_all</code></a></h3>
+<p>The list comes from the <a href="../../capabilities/access/clients.html">clients reader</a>’s <a href="../../capabilities/access/clients.html#item-ClientsReader--list"><code>list</code></a>, as <a href="../../capabilities/access/clients.html#item-ClientView"><code>ClientView</code></a>s. The secret’s hash never leaves the server, and the essential apps (see <a href="../../domain/client.html#item-is_essential_client"><code>is_essential_client</code></a>) are marked so the list offers no switch for them. <strong>Each app also says whether the registration endpoint will refuse to register over or delete it, and why</strong>: <code>kept</code> is <code>server_defined</code> or <code>host_ensured</code>, as the refusal names it, and <code>null</code> for an app it won’t refuse. An app registered for a HALO catalog entry carries it as <code>softwareId</code>, <code>null</code> for any other. <code>PATCH</code> answers with the same body.</p>
+<div id="item-ClientBody" class="item-anchor"></div>
+
+<p>A registered OAuth client as the Owner’s “Trusted apps” list reads it. Every
+column of the <code>clients</code> row <strong>except <code>secret_hash</code></strong>, which never leaves the
+server, and <code>registration_source</code>, with the three refresh columns as one
+<code>refreshPolicy</code>, plus <code>essential</code> — whether the Owner needs the app to get
+in, so it can’t be disabled and the list offers no switch for it — and
+<code>kept</code>, why the registration endpoint won’t register over or delete it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) struct ClientBody {
+    /// The public identifier the app sends on every OAuth request.
+    client_id: String,
+    /// The app's display name, shown on the consent card and in this list.
+    name: String,
+    /// `public` or `confidential`.
+    kind: ClientKind,
+    /// Absolute redirect URLs, matched exactly at `/oauth/authorize`.
+    redirect_uris: Vec&lt;Url&gt;,
+    /// The scopes the app may request; a request outside them is refused or,
+    /// for an app trusted on first use, shown to the Owner as a change.
+    allowed_scopes: Vec&lt;String&gt;,
+    /// The `grant_type` values the client may use at `/oauth/token`.
+    allowed_grant_types: Vec&lt;AllowedGrantType&gt;,
+    /// When the app was registered: seeded, or first approved by the Owner.
+    registered_at: DateTime&lt;Utc&gt;,
+    /// Set while the client is disabled; `null` when it is enabled.
+    disabled_at: Option&lt;DateTime&lt;Utc&gt;&gt;,
+    /// The HALO catalog entry the app was registered for (RFC 7591
+    /// `software_id`); `null` when no registration named one.
+    software_id: Option&lt;String&gt;,
+    /// The page a launcher opens to launch the app (`initiate_login_uri`);
+    /// absent when no registration gave one, so the app can't be launched.
+    initiate_login_uri: Option&lt;Url&gt;,
+    /// The app's logo (RFC 7591 `logo_uri`); absent when no registration gave
+    /// one.
+    logo_uri: Option&lt;Url&gt;,
+    /// Whether the Owner needs this app to get in (the host app's client, the
+    /// browser-session client, the Launcher's or the Authorization app's);
+    /// disabling it is refused.
+    essential: bool,
+    /// Why the server keeps the app, which the registration endpoint neither
+    /// registers over nor deletes; `null` for an app it does.
+    kept: Option&lt;KeptClient&gt;,
+    /// How long the app's refresh-token families last once it has signed in.
+    refresh_policy: RefreshPolicyBody,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/list_all.rs#L24-L71"><code>authorization-server-rust/src/http/routes/clients/list_all.rs</code> lines 24–71</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-ClientBody--from" class="item-anchor"></div>
+
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn from(
+    ClientView {
+        client,
+        essential,
+        kept,
+    }: ClientView,
+) -&gt; Self {
+    ClientBody {
+        client_id: client.client_id,
+        name: client.name,
+        kind: client.kind,
+        redirect_uris: client.redirect_uris,
+        allowed_scopes: client.allowed_scopes,
+        allowed_grant_types: client.allowed_grant_types,
+        registered_at: client.registered_at,
+        disabled_at: client.disabled_at,
+        software_id: client.software_id,
+        initiate_login_uri: client.initiate_login_uri,
+        logo_uri: client.logo_uri,
+        essential,
+        kept,
+        refresh_policy: client.refresh_policy.into(),
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/list_all.rs#L104-L127"><code>authorization-server-rust/src/http/routes/clients/list_all.rs</code> lines 104–127</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-handle_list_clients" class="item-anchor"></div>
+
+<p><code>GET /authorization/clients</code> — every registered OAuth client (seeded or trusted on first
+use), disabled ones included, ordered by <code>clientId</code>. Acquired through
+<a href="../../assembly/access-bindings.html#item-LiveClientsReader"><code>LiveClientsReader</code></a> (scope <code>wildflower/Client.r</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_list_clients(
+    clients: Scoped&lt;LiveClientsReader&gt;,
+) -&gt; Result&lt;Json&lt;Vec&lt;ClientBody&gt;&gt;, AuthorizationServerError&gt; {
+    Ok(Json(
+        clients.list()?.into_iter().map(ClientBody::from).collect(),
+    ))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/list_all.rs#L142-L148"><code>authorization-server-rust/src/http/routes/clients/list_all.rs</code> lines 142–148</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="update_by_id"><a class="header" href="#update_by_id"><code>update_by_id</code></a></h3>
+<p><strong>The Owner may change two things about an app: whether it is disabled, and its refresh policy.</strong> A body carries exactly one of them; one with both, or neither, is refused. Any time sent disables the app now, stamped with the server’s clock, so a disable can’t be scheduled or backdated. The <a href="../../capabilities/access/clients.html">clients updater</a>’s <a href="../../capabilities/access/clients.html#item-ClientsUpdater--set_disabled_at"><code>set_disabled_at</code></a> is what refuses an essential app. A refresh policy is replaced whole, each limit in seconds, and a limit under a second or past the 365-day ceiling is refused as the body is read. <strong>Each field is read on its own before one is required</strong> (<a href="#item-UpdateClientFields"><code>UpdateClientFields</code></a>), so the <code>422</code> names what was wrong: the limit and its range, or that the body must send exactly one change.</p>
+<div id="item-RefreshPolicyBody" class="item-anchor"></div>
+
+<p>A client’s refresh policy on the wire, each limit in whole seconds. Every
+field is required, <code>null</code> included.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) struct RefreshPolicyBody {
+    /// How long a family may go unrefreshed, from its last rotation, in
+    /// seconds; `null` for no idle limit.
+    pub(super) idle_ttl_seconds: Option&lt;i64&gt;,
+    /// How long a family may last from when it was issued, in seconds;
+    /// `null` for only the 365-day ceiling.
+    pub(super) max_ttl_seconds: Option&lt;i64&gt;,
+    /// Whether a family ends when the browser session it was minted under
+    /// expires.
+    pub(super) ends_with_browser_session: bool,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/list_all.rs#L77-L91"><code>authorization-server-rust/src/http/routes/clients/list_all.rs</code> lines 77–91</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-RefreshPolicyBody--from" class="item-anchor"></div>
+
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn from(refresh_policy: RefreshPolicy) -&gt; Self {
+    RefreshPolicyBody {
+        idle_ttl_seconds: refresh_policy.idle_ttl.map(|limit| limit.num_seconds()),
+        max_ttl_seconds: refresh_policy.max_ttl.map(|limit| limit.num_seconds()),
+        ends_with_browser_session: refresh_policy.ends_with_browser_session,
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/list_all.rs#L94-L100"><code>authorization-server-rust/src/http/routes/clients/list_all.rs</code> lines 94–100</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-UpdateClientBody" class="item-anchor"></div>
+
+<p>Body of <code>PATCH /authorization/clients/{clientId}</code> — one of the two things
+the Owner can change about a client, each its own shape: whether it is
+disabled, or its refresh policy.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) enum UpdateClientBody {
+    /// Disable or re-enable the client.
+    DisabledAt(DisabledAtChange),
+    /// Replace the client's refresh policy.
+    RefreshPolicy(RefreshPolicyChange),
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L25-L30"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 25–30</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-DisabledAtChange" class="item-anchor"></div>
+
+<p>Disable or re-enable a client.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) struct DisabledAtChange {
+    /// Any time to disable the client now, or `null` to re-enable it. The
+    /// server stamps its own now whatever time is sent, so a disable can't be
+    /// scheduled or backdated. Required, `null` included.
+    disabled_at: Option&lt;DateTime&lt;Utc&gt;&gt;,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L35-L41"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 35–41</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-RefreshPolicyChange" class="item-anchor"></div>
+
+<p>Replace a client’s refresh policy.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) struct RefreshPolicyChange {
+    /// The whole new policy. Each limit is at least a second and at most the
+    /// 365-day ceiling; a body outside that is refused.
+    refresh_policy: RefreshPolicy,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L46-L51"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 46–51</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-UpdateClientFields" class="item-anchor"></div>
+
+<p>The fields of an <a href="#item-UpdateClientBody"><code>UpdateClientBody</code></a> as sent, each read on its own so
+its error names it, before exactly one is required. An absent field is
+<code>None</code>; a sent <code>"disabledAt": null</code> is <code>Some(None)</code>, so leaving the field
+out can’t re-enable a client.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>struct UpdateClientFields {
+    /// The sent `disabledAt`, `null` included.
+    disabled_at: Option&lt;Option&lt;DateTime&lt;Utc&gt;&gt;&gt;,
+    /// The sent `refreshPolicy`, its limits checked.
+    refresh_policy: Option&lt;RefreshPolicy&gt;,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L59-L66"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 59–66</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-UpdateClientBody--try_from" class="item-anchor"></div>
+
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn try_from(sent_fields: UpdateClientFields) -&gt; Result&lt;Self, Self::Error&gt; {
+    match sent_fields {
+        UpdateClientFields {
+            disabled_at: Some(disabled_at),
+            refresh_policy: None,
+        } =&gt; Ok(UpdateClientBody::DisabledAt(DisabledAtChange {
+            disabled_at,
+        })),
+        UpdateClientFields {
+            disabled_at: None,
+            refresh_policy: Some(refresh_policy),
+        } =&gt; Ok(UpdateClientBody::RefreshPolicy(RefreshPolicyChange {
+            refresh_policy,
+        })),
+        UpdateClientFields { .. } =&gt; Err("send exactly one of disabledAt and refreshPolicy"),
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L71-L87"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 71–87</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-refresh_policy_from_body" class="item-anchor"></div>
+
+<p>Read a <a href="#item-RefreshPolicyBody"><code>RefreshPolicyBody</code></a> as a <a href="../../domain/client.html#item-RefreshPolicy"><code>RefreshPolicy</code></a>, refusing a limit a
+client may not hold (see <a href="../../domain/client.html#item-refresh_limit_from_seconds"><code>refresh_limit_from_seconds</code></a>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn refresh_policy_from_body&lt;'de, D: Deserializer&lt;'de&gt;&gt;(
+    deserializer: D,
+) -&gt; Result&lt;RefreshPolicy, D::Error&gt; {
+    let body = RefreshPolicyBody::deserialize(deserializer)?;
+    let limit = |seconds: Option&lt;i64&gt;| {
+        seconds
+            .map(|seconds| {
+                refresh_limit_from_seconds(seconds).ok_or_else(|| {
+                    serde::de::Error::custom(format!(
+                        "a refresh limit of {seconds} seconds is not between a second and 365 days"
+                    ))
+                })
+            })
+            .transpose()
+    };
+    Ok(RefreshPolicy {
+        idle_ttl: limit(body.idle_ttl_seconds)?,
+        max_ttl: limit(body.max_ttl_seconds)?,
+        ends_with_browser_session: body.ends_with_browser_session,
+    })
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L106-L126"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 106–126</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-handle_update_client" class="item-anchor"></div>
+
+<p><code>PATCH /authorization/clients/{clientId}</code> — disable or re-enable a client,
+or replace its refresh policy; answers with the client as stored.</p>
+<ul>
+<li>A disable is stamped with the server’s now, whatever time is sent. A
+disabled client is refused at <code>/oauth/authorize</code> and <code>/oauth/token</code>.
+Idempotent (a client that already has a <code>disabledAt</code> keeps it).
+Disabling an essential client — the host app’s, the browser-session
+client, the Launcher’s or the Authorization app’s — is refused with
+<code>409 EssentialClient</code>.</li>
+<li>A new <code>refreshPolicy</code> applies to the client’s refresh-token families on
+their next refresh.</li>
+</ul>
+<p>Acquired through <a href="../../assembly/access-bindings.html#item-LiveClientsUpdater"><code>LiveClientsUpdater</code></a> (scope <code>wildflower/Client.u</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_update_client(
+    clients: Scoped&lt;LiveClientsUpdater&gt;,
+    Path(client_id): Path&lt;String&gt;,
+    Json(body): Json&lt;UpdateClientBody&gt;,
+) -&gt; Result&lt;Json&lt;ClientBody&gt;, AuthorizationServerError&gt; {
+    let updated = match body {
+        UpdateClientBody::DisabledAt(DisabledAtChange { disabled_at }) =&gt; {
+            let stamp = disabled_at.map(|_sent| Utc::now());
+            clients.set_disabled_at(&amp;client_id, stamp)?
+        }
+        UpdateClientBody::RefreshPolicy(RefreshPolicyChange { refresh_policy }) =&gt; {
+            clients.set_refresh_policy(&amp;client_id, refresh_policy)?
+        }
+    };
+    Ok(Json(updated.into()))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/clients/update_by_id.rs#L154-L169"><code>authorization-server-rust/src/http/routes/clients/update_by_id.rs</code> lines 154–169</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The <a href="../../integration-tests/client-management.html">Client Management</a> tests hold these routes to listing without secrets, the server’s own time, idempotence, refusing a body without <code>disabledAt</code>, the essential apps, a <code>404</code> for an unknown app, a disabled app being refused at <code>/oauth/authorize</code> until it is re-enabled, a refused body saying why, and a changed refresh policy applying on the next refresh.</p>
+<h2 id="httproutesregister"><a class="header" href="#httproutesregister"><code>http::routes::register</code></a></h2>
+<p><strong>The standard way to add and remove an app’s client</strong>: RFC 7591’s registration endpoint at <code>/authorization/register</code>, and RFC 7592’s client configuration endpoint for each client beneath it. The launcher calls them when the Owner adds an app from the catalog or removes one. The bodies use the RFCs’ names and shapes, and a refused registration answers with RFC 7591’s error codes. The deliberate departures from the RFCs are listed on the module:</p>
+<div id="item-register" class="item-anchor"></div>
+
+<p>Owner-scoped client registration: <code>/register</code>, the RFC 7591 registration
+endpoint, and <code>/register/{clientId}</code>, each client’s RFC 7592 client
+configuration endpoint. One module per route handler (<code>create</code>,
+<code>get_by_id</code>, <code>delete_by_id</code>); <code>openapi_router()</code> is the only path table.</p>
+<p>Where these routes depart from the RFCs:</p>
+<ul>
+<li><strong>A request may name its <code>client_id</code>.</strong> An app that compiles its id in,
+as the HALO catalog lists it, is registered under that id; without one
+the server mints one.</li>
+<li><strong>The Owner’s bearer is the only credential.</strong> Every route takes a
+<code>wildflower/Client.*</code> scope through <code>Scoped&lt;…&gt;</code>, in place of RFC 7591’s
+initial access token and RFC 7592’s registration access token, so no
+response carries a <code>registration_access_token</code>.</li>
+<li><strong>No <code>PUT</code>.</strong> A registration is read or deleted, never updated here.</li>
+<li><strong>Public clients only.</strong> <code>token_endpoint_auth_method</code> must be <code>none</code>.</li>
+<li><strong>No custom-scheme redirects.</strong> RFC 7591 §5 also permits a redirect URI
+in an app’s own scheme (<code>exampleapp://…</code>), which is refused here, as at
+<code>/oauth/authorize</code>. The rest is what §5 requires: <code>https</code>, or <code>http</code>
+only to the local machine (<code>localhost</code>, <code>127.0.0.0/8</code> or <code>[::1]</code>).</li>
+<li><strong>An unknown client is a <code>404</code></strong>, not RFC 7592’s <code>401</code>, which the
+Owner’s UI would read as its own session ending.</li>
+<li><strong>A deleted <code>client_id</code> can still ask at <code>/oauth/authorize</code>.</strong> RFC 7592
+§2.3 has a delete keep the id from being used there. Here an id with no
+row is trusted on first use, so the request goes to the Owner as a new
+app’s, and gets nothing unless they approve it. At <code>/oauth/token</code> the id
+is refused as an unknown client.</li>
+</ul>
+<h3 id="openapi_router-2"><a class="header" href="#openapi_router-2"><code>openapi_router</code></a></h3>
+<div id="item-register--openapi_router" class="item-anchor"></div>
+
+<p>The <code>/register</code> route table, as an <code>OpenApiRouter</code> so the spec is
+collected from the routes that serve traffic: <code>POST /register</code> registers,
+and <code>/register/{clientId}</code> answers both <code>GET</code> and <code>DELETE</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) fn openapi_router() -&gt; OpenApiRouter&lt;Arc&lt;AuthorizationServerState&gt;&gt; {
+    OpenApiRouter::new()
+        .routes(routes!(create::handle_register_client))
+        .routes(routes!(
+            get_by_id::handle_get_client,
+            delete_by_id::handle_delete_client
+        ))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/mod.rs#L47-L54"><code>authorization-server-rust/src/http/routes/register/mod.rs</code> lines 47–54</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="create"><a class="header" href="#create"><code>create</code></a></h3>
+<p><strong>The handler reads the RFC metadata into a registration; the <a href="../../capabilities/access/clients.html">clients registrar</a>’s <a href="../../capabilities/access/clients.html#item-ClientsRegistrar--register"><code>register</code></a> decides what it does to the stored row.</strong> Reading the metadata is where the endpoint’s limits are: <code>token_endpoint_auth_method</code> must be <code>none</code>; there must be 1 to 20 redirect URIs, even for a client that only uses the device flow, and each must be an absolute URL by the rule <code>/oauth/authorize</code> holds a presented one to (<a href="../../domain/authorization-code.html#item-parse_redirect_uri"><code>parse_redirect_uri</code></a>), with no fragment, and <code>https</code>, or plain <code>http</code> only to a loopback host (<a href="../../domain/authorization-code.html#item-is_https_or_loopback"><code>is_https_or_loopback</code></a>): <code>localhost</code>, <code>127.0.0.0/8</code> or <code>[::1]</code>, so an app’s own scheme is refused; a <code>client_id</code> and a <code>software_id</code> are at most 255 characters and a <code>client_name</code> at most 100, none blank nor holding a control character; a <code>client_id</code> and a <code>client_name</code> hold no bidirectional formatting character, so neither can render as another name, and a <code>client_id</code> is not <code>.</code> or <code>..</code>, which a URL can’t carry as a segment, the rule trust on first use holds a new <code>client_id</code> to as well (<a href="../../domain/client.html#item-is_registrable_client_id"><code>is_registrable_client_id</code></a>); an <code>initiate_login_uri</code> is held to what a redirect URI is, since a launcher sends the browser there, and a <code>logo_uri</code> is <code>https</code>; a <code>scope</code> string is at most 4096 characters. <strong>Fields that contradict each other are refused</strong>, since the client they describe couldn’t work: grant types that never get a first token, response types the grant types don’t imply, <code>offline_access</code> without the <code>refresh_token</code> grant type. A body that isn’t JSON, or a field of the wrong type, is refused with the same error body. Metadata the server doesn’t use is ignored. A created client is a <code>201</code>; one already registered is a <code>200</code>. The answer is the stored client, never a secret or a registration access token, with the <code>registration_client_uri</code> the <a href="../extractors.html#item-RegistrationEndpoint"><code>RegistrationEndpoint</code></a> names.</p>
+<div id="item-ClientMetadata" class="item-anchor"></div>
+
+<p>RFC 7591 §2 client metadata, the body of <code>POST /authorization/register</code>.
+Metadata this server doesn’t use is ignored, as §2 asks. <code>client_id</code> is
+this server’s one addition to RFC 7591, where the server always chooses
+the id: an app whose id is compiled in, as the HALO catalog lists it,
+presents it and is registered under it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) struct ClientMetadata {
+    /// The id to register the client under, at most 255 characters with no
+    /// control or bidirectional formatting characters, and not `.` or `..`;
+    /// the server mints one when it is absent.
+    client_id: Option&lt;String&gt;,
+    /// Where the client may send a browser back to: 1 to 20 absolute URLs
+    /// without a fragment, each `https`, or `http` to `localhost`,
+    /// `127.0.0.0/8` or `[::1]`, matched exactly at
+    /// `/oauth/authorize`. Required even of a client that only uses the
+    /// device flow.
+    redirect_uris: Vec&lt;String&gt;,
+    /// The `grant_type` values the client may use at `/oauth/token`;
+    /// `authorization_code` alone when absent (§2). One of them must be
+    /// `authorization_code` or the device code, which a client gets its first
+    /// token with.
+    grant_types: Option&lt;Vec&lt;String&gt;&gt;,
+    /// The `response_type` values the client may use at `/oauth/authorize`:
+    /// `code` for a client with the `authorization_code` grant, none for any
+    /// other (§2.1). What the grant types imply when absent.
+    response_types: Option&lt;Vec&lt;String&gt;&gt;,
+    /// How the client authenticates at `/oauth/token`: `none`, the only
+    /// method registered here. Absent is `client_secret_basic` (§2), and is
+    /// refused like it.
+    token_endpoint_auth_method: Option&lt;String&gt;,
+    /// The name the consent card shows, at most 100 characters with no control
+    /// or bidirectional formatting characters; the `client_id` when absent.
+    client_name: Option&lt;String&gt;,
+    /// The scopes the client may ask for without the Owner being warned,
+    /// space-separated, at most 4096 characters; none when absent.
+    /// `offline_access` needs the `refresh_token` grant type.
+    scope: Option&lt;String&gt;,
+    /// The HALO catalog entry the client is registered for, at most 255
+    /// characters with no control characters.
+    software_id: Option&lt;String&gt;,
+    /// The page that starts the client's sign-in when opened with `iss` and
+    /// `launch`, a SMART app's launch URL (OpenID Connect Dynamic Client
+    /// Registration §2): an absolute URL without a fragment, `https`, or
+    /// `http` to `localhost`, `127.0.0.0/8` or `[::1]`.
+    initiate_login_uri: Option&lt;String&gt;,
+    /// The client's logo: an absolute `https` URL.
+    logo_uri: Option&lt;String&gt;,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L34-L76"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 34–76</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-ClientRegistration--try_from" class="item-anchor"></div>
+
+<p>Read the metadata as a public client’s registration, minting a
+<code>client_id</code> when it names none.</p>
+<h4 id="errors"><a class="header" href="#errors">Errors</a></h4>
+<p><a href="../../domain/errors.html#item-AuthorizationServerError"><code>AuthorizationServerError::InvalidRedirectUri</code></a> for no redirect URI,
+more than 20, or one that isn’t an absolute URL without a fragment,
+<code>https</code> or <code>http</code> to a loopback host;
+<a href="../../domain/errors.html#item-AuthorizationServerError"><code>AuthorizationServerError::InvalidClientMetadata</code></a> for an auth method
+other than <code>none</code>, a <code>client_id</code>, <code>software_id</code> or <code>client_name</code> that
+is blank, too long or holds a control character, a <code>client_id</code> or
+<code>client_name</code> with a bidirectional formatting character, a <code>client_id</code>
+that is a dot segment, an <code>initiate_login_uri</code> or <code>logo_uri</code> outside
+what its field says, a <code>scope</code> too long, a grant type <code>/oauth/token</code>
+doesn’t take, or fields that contradict each other
+(<a href="#item-ensure_consistent"><code>ensure_consistent</code></a>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn try_from(metadata: ClientMetadata) -&gt; Result&lt;Self, Self::Error&gt; {
+    let ClientMetadata {
+        client_id,
+        redirect_uris,
+        grant_types,
+        response_types,
+        token_endpoint_auth_method,
+        client_name,
+        scope,
+        software_id,
+        initiate_login_uri,
+        logo_uri,
+    } = metadata;
+    if token_endpoint_auth_method.as_deref() != Some("none") {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "token_endpoint_auth_method must be none: this server registers \
+                          public clients only",
+        });
+    }
+    let client_id = match client_id {
+        Some(client_id) if !is_registrable_client_id(&amp;client_id) =&gt; {
+            return Err(AuthorizationServerError::InvalidClientMetadata {
+                description: "client_id must be 1 to 255 characters with no control or \
+                              bidirectional formatting characters, and not blank, . or ..",
+            })
+        }
+        Some(client_id) =&gt; client_id,
+        None =&gt; mint_client_id(),
+    };
+    if client_name
+        .as_deref()
+        .is_some_and(|name| !is_displayable_name(name))
+    {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "client_name must be 1 to 100 characters with no control or \
+                          bidirectional formatting characters, and not blank",
+        });
+    }
+    if software_id
+        .as_deref()
+        .is_some_and(|software_id| !is_presentable_text(software_id, MAX_SOFTWARE_ID_CHARS))
+    {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "software_id must be 1 to 255 characters with no control \
+                          characters, and not blank",
+        });
+    }
+    if scope
+        .as_deref()
+        .is_some_and(|scope| scope.chars().count() &gt; MAX_SCOPE_CHARS)
+    {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "scope must be at most 4096 characters",
+        });
+    }
+    let allowed_scopes: Vec&lt;String&gt; = scope
+        .iter()
+        .flat_map(|scope| scope.split_whitespace())
+        .map(str::to_owned)
+        .collect();
+    let allowed_grant_types = grant_types_of(grant_types)?;
+    ensure_consistent(
+        &amp;allowed_grant_types,
+        response_types.as_deref(),
+        &amp;allowed_scopes,
+    )?;
+    Ok(ClientRegistration {
+        client_id,
+        name: client_name,
+        redirect_uris: redirect_uris_of(&amp;redirect_uris)?,
+        allowed_scopes,
+        allowed_grant_types,
+        software_id,
+        initiate_login_uri: initiate_login_uri
+            .as_deref()
+            .map(initiate_login_uri_of)
+            .transpose()?,
+        logo_uri: logo_uri.as_deref().map(logo_uri_of).transpose()?,
+    })
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L97-L176"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 97–176</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-is_displayable_name" class="item-anchor"></div>
+
+<p>Whether <code>name</code> is fit to show the Owner as an app’s name: presentable
+text of at most <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L180"><code>MAX_CLIENT_NAME_CHARS</code></a> characters, with no
+bidirectional formatting character.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn is_displayable_name(name: &amp;str) -&gt; bool {
+    is_presentable_text(name, MAX_CLIENT_NAME_CHARS) &amp;&amp; !holds_bidirectional_formatting(name)
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L194-L196"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 194–196</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>A plain or accented name is displayable; a blank one, one too long,
+one with a control character and one with any bidirectional formatting
+character are not.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn a_displayable_name_has_no_control_or_bidirectional_formatting_character() {
+    for displayable in ["Catalog App", "Médicaments", "عيادة", &amp;"n".repeat(100)] {
+        assert!(is_displayable_name(displayable), "{displayable:?}");
+    }
+    let too_long = "n".repeat(101);
+    for refused in [" ", "Catalog\nApp", "Catalog\u{7}App", too_long.as_str()] {
+        assert!(!is_displayable_name(refused), "{refused:?}");
+    }
+    for formatting in BIDIRECTIONAL_FORMATTING {
+        let name = format!("Medi{formatting}cations");
+        assert!(!is_displayable_name(&amp;name), "{formatting:?}");
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L452-L464"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 452–464</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-redirect_uris_of" class="item-anchor"></div>
+
+<p>The sent <code>redirect_uris</code>, each parsed by the rule <code>/oauth/authorize</code> holds a
+presented one to (<a href="../../domain/authorization-code.html#item-parse_redirect_uri"><code>parse_redirect_uri</code></a>), without a fragment (RFC 6749
+§3.1.2), and <code>https</code> or <code>http</code> to a loopback host
+(<a href="../../domain/authorization-code.html#item-is_https_or_loopback"><code>is_https_or_loopback</code></a>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn redirect_uris_of(sent: &amp;[String]) -&gt; Result&lt;Vec&lt;Url&gt;, AuthorizationServerError&gt; {
+    if sent.is_empty() || sent.len() &gt; MAX_REDIRECT_URIS {
+        return Err(AuthorizationServerError::InvalidRedirectUri {
+            description: "redirect_uris must list 1 to 20 URLs",
+        });
+    }
+    sent.iter()
+        .map(|redirect_uri| {
+            parse_redirect_uri(redirect_uri)
+                .ok()
+                .filter(|url| url.fragment().is_none() &amp;&amp; is_https_or_loopback(url))
+                .ok_or(AuthorizationServerError::InvalidRedirectUri {
+                    description: "each redirect_uri must be an absolute https URL, or http \
+                                  to localhost, 127.0.0.0/8 or [::1], without a fragment",
+                })
+        })
+        .collect()
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L202-L219"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 202–219</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-grant_types_of" class="item-anchor"></div>
+
+<p>The sent <code>grant_types</code>, each read by its wire name, or
+<code>authorization_code</code> alone when none were sent.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn grant_types_of(
+    sent: Option&lt;Vec&lt;String&gt;&gt;,
+) -&gt; Result&lt;Vec&lt;AllowedGrantType&gt;, AuthorizationServerError&gt; {
+    let Some(sent) = sent else {
+        return Ok(vec![AllowedGrantType::AuthorizationCode]);
+    };
+    sent.iter()
+        .map(|grant_type| {
+            AllowedGrantType::deserialize(grant_type.as_str().into_deserializer()).map_err(
+                |_: serde::de::value::Error| AuthorizationServerError::InvalidClientMetadata {
+                    description: "grant_types holds a grant type /oauth/token does not take",
+                },
+            )
+        })
+        .collect()
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L247-L262"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 247–262</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-ensure_consistent" class="item-anchor"></div>
+
+<p>Refuse metadata whose fields contradict each other, which would register a
+client that can’t work (RFC 7591 §2.1):</p>
+<ul>
+<li>no grant type gets a first token: neither <code>authorization_code</code> nor the
+device code is among them;</li>
+<li>the <code>response_types</code> sent aren’t what the grant types imply: <code>code</code> with
+<code>authorization_code</code>, none without it;</li>
+<li><code>offline_access</code> without the <code>refresh_token</code> grant type, which would earn
+the client a refresh token <code>/oauth/token</code> then refuses.</li>
+</ul>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn ensure_consistent(
+    grant_types: &amp;[AllowedGrantType],
+    sent_response_types: Option&lt;&amp;[String]&gt;,
+    scopes: &amp;[String],
+) -&gt; Result&lt;(), AuthorizationServerError&gt; {
+    if !grant_types.contains(&amp;AllowedGrantType::AuthorizationCode)
+        &amp;&amp; !grant_types.contains(&amp;AllowedGrantType::DeviceCode)
+    {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "grant_types must hold authorization_code or \
+                          urn:ietf:params:oauth:grant-type:device_code",
+        });
+    }
+    if sent_response_types.is_some_and(|sent| sent != response_types_for(grant_types)) {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "response_types must be [\"code\"] with the authorization_code grant \
+                          type, and empty without it",
+        });
+    }
+    if scopes
+        .iter()
+        .any(|scope| scope == KnownScope::OfflineAccess.as_str())
+        &amp;&amp; !grant_types.contains(&amp;AllowedGrantType::RefreshToken)
+    {
+        return Err(AuthorizationServerError::InvalidClientMetadata {
+            description: "the offline_access scope needs the refresh_token grant type",
+        });
+    }
+    Ok(())
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L273-L302"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 273–302</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-response_types_for" class="item-anchor"></div>
+
+<p>The <code>response_types</code> a client with <code>grant_types</code> may use at
+<code>/oauth/authorize</code> (RFC 7591 §2.1): <code>code</code> with <code>authorization_code</code>, none
+without it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn response_types_for(grant_types: &amp;[AllowedGrantType]) -&gt; &amp;'static [&amp;'static str] {
+    if grant_types.contains(&amp;AllowedGrantType::AuthorizationCode) {
+        &amp;["code"]
+    } else {
+        &amp;[]
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L307-L313"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 307–313</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-ClientInformationResponse" class="item-anchor"></div>
+
+<p>RFC 7591 §3.2.1 client information response, with RFC 7592 §3’s
+<code>registration_client_uri</code>: the client as stored. It carries no
+<code>client_secret</code>, since only public clients are registered here, and no
+<code>registration_access_token</code>, since the Owner’s bearer stands in for it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) struct ClientInformationResponse {
+    /// The client's id: the one presented, or the one minted for it.
+    client_id: String,
+    /// When the client was registered, in seconds since the Unix epoch.
+    client_id_issued_at: i64,
+    /// Where the client may send a browser back to.
+    redirect_uris: Vec&lt;Url&gt;,
+    /// The `grant_type` values the client may use at `/oauth/token`.
+    grant_types: Vec&lt;AllowedGrantType&gt;,
+    /// The `response_type` values the client may use at `/oauth/authorize`:
+    /// `code` with the `authorization_code` grant type, none without it.
+    response_types: &amp;'static [&amp;'static str],
+    /// `none` for a public client, `client_secret_basic` for a confidential
+    /// one.
+    token_endpoint_auth_method: &amp;'static str,
+    /// The name the consent card shows.
+    client_name: String,
+    /// The scopes the client may ask for without the Owner being warned,
+    /// space-separated.
+    scope: String,
+    /// The HALO catalog entry the client was registered for; absent when it
+    /// was registered any other way.
+    software_id: Option&lt;String&gt;,
+    /// The page that starts the client's sign-in when opened with `iss` and
+    /// `launch`; absent when no registration gave one.
+    initiate_login_uri: Option&lt;Url&gt;,
+    /// The client's logo; absent when no registration gave one.
+    logo_uri: Option&lt;Url&gt;,
+    /// The client's configuration endpoint, where it is read and deleted.
+    registration_client_uri: String,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L320-L358"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 320–358</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-ClientInformationResponse--new" class="item-anchor"></div>
+
+<p><code>client</code> as the registration routes answer with it, its configuration
+endpoint under <code>registration_endpoint</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) fn new(registration_endpoint: &amp;RegistrationEndpoint, client: Client) -&gt; Self {
+    ClientInformationResponse {
+        registration_client_uri: registration_endpoint
+            .registration_client_uri(&amp;client.client_id),
+        client_id_issued_at: client.registered_at.timestamp(),
+        token_endpoint_auth_method: match client.kind {
+            ClientKind::Public =&gt; "none",
+            ClientKind::Confidential =&gt; "client_secret_basic",
+        },
+        scope: client.allowed_scopes.join(" "),
+        client_id: client.client_id,
+        redirect_uris: client.redirect_uris,
+        response_types: response_types_for(&amp;client.allowed_grant_types),
+        grant_types: client.allowed_grant_types,
+        client_name: client.name,
+        software_id: client.software_id,
+        initiate_login_uri: client.initiate_login_uri,
+        logo_uri: client.logo_uri,
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L363-L382"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 363–382</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-handle_register_client" class="item-anchor"></div>
+
+<p><code>POST /authorization/register</code> — register a public client from its RFC
+7591 metadata and answer with it as stored.</p>
+<ul>
+<li>No client holds the <code>client_id</code>: one is created, trusted on first use,
+so a later request outside its registration still reaches the Owner
+with a warning. <code>201</code>.</li>
+<li>A client holds it and the metadata is within its registration: only
+its blanks are filled, a <code>software_id</code>, <code>initiate_login_uri</code> or
+<code>logo_uri</code> where it has none and the name where it is still the
+<code>client_id</code>. <code>200</code>.</li>
+<li>A client holds it and the metadata steps outside its registration, or
+names another <code>software_id</code>: <code>400 invalid_client_metadata</code>, and nothing
+changes. A registration is never widened here.</li>
+<li>Another client holds the <code>software_id</code>: <code>400 invalid_client_metadata</code>,
+and nothing changes. <code>$set-context</code> launches the one client registered
+under a <code>software_id</code>.</li>
+<li>The client is server-defined: <code>403 ServerDefinedClient</code>.</li>
+<li>The client is one the host ensures, the Launcher’s or the Authorization
+app’s: <code>403 HostEnsuredClient</code>, whether or not a row holds it.</li>
+<li>The body isn’t the JSON object described: <code>400 invalid_client_metadata</code>.</li>
+</ul>
+<p>Acquired through <a href="../../assembly/access-bindings.html#item-LiveClientsRegistrar"><code>LiveClientsRegistrar</code></a> (scope <code>wildflower/Client.c</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_register_client(
+    clients: Scoped&lt;LiveClientsRegistrar&gt;,
+    registration_endpoint: RegistrationEndpoint,
+    metadata: Result&lt;Json&lt;ClientMetadata&gt;, JsonRejection&gt;,
+) -&gt; Result&lt;(StatusCode, Json&lt;ClientInformationResponse&gt;), AuthorizationServerError&gt; {
+    let Json(metadata) = metadata.map_err(|_| AuthorizationServerError::InvalidClientMetadata {
+        description: "the body must be a JSON object of client metadata, each field of the \
+                          type RFC 7591 gives it",
+    })?;
+    let registration = ClientRegistration::try_from(metadata)?;
+    let (status, client) = match clients.register(registration, Utc::now())? {
+        RegistrationOutcome::Created(client) =&gt; (StatusCode::CREATED, client),
+        RegistrationOutcome::AlreadyRegistered(client) =&gt; (StatusCode::OK, client),
+    };
+    Ok((
+        status,
+        Json(ClientInformationResponse::new(
+            &amp;registration_endpoint,
+            client,
+        )),
+    ))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/create.rs#L420-L441"><code>authorization-server-rust/src/http/routes/register/create.rs</code> lines 420–441</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="get_by_id-1"><a class="header" href="#get_by_id-1"><code>get_by_id</code></a></h3>
+<p>The handler reads through the <a href="../../capabilities/access/clients.html">clients reader</a>’s <a href="../../capabilities/access/clients.html#item-ClientsReader--get"><code>get</code></a>. The path segment is percent-decoded, so a <code>client_id</code> that isn’t a plain segment reads back from the URI it was given.</p>
+<div id="item-handle_get_client" class="item-anchor"></div>
+
+<p><code>GET /authorization/register/{clientId}</code> — the client as stored, in the
+shape registering it answers with, or <code>404</code> when no client has the id. A
+server-defined client can be read like any other. Through
+<code>Scoped&lt;LiveClientsReader&gt;</code> (<code>wildflower/Client.r</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_get_client(
+    clients: Scoped&lt;LiveClientsReader&gt;,
+    registration_endpoint: RegistrationEndpoint,
+    Path(client_id): Path&lt;String&gt;,
+) -&gt; Result&lt;Json&lt;ClientInformationResponse&gt;, AuthorizationServerError&gt; {
+    let client = clients.get(&amp;client_id)?;
+    Ok(Json(ClientInformationResponse::new(
+        &amp;registration_endpoint,
+        client,
+    )))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/get_by_id.rs#L29-L39"><code>authorization-server-rust/src/http/routes/register/get_by_id.rs</code> lines 29–39</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="delete_by_id"><a class="header" href="#delete_by_id"><code>delete_by_id</code></a></h3>
+<p><strong>Deleting a client takes back everything it was issued.</strong> The <a href="../../capabilities/access/clients.html">clients deleter</a>’s <a href="../../capabilities/access/clients.html#item-ClientsDeleter--delete"><code>delete</code></a> owns the cascade: the client’s revocation epoch moves to now, its grants, authorization codes, requests and the launch contexts bound to it are deleted, its refresh-token families expired, its row deleted, the Owner prompt republished, and its epoch moved again. It needs <code>wildflower/Client.d</code> alone. The caller’s own client, read from its claims through <code>Authenticated&lt;LiveSessionReader&gt;</code>, is refused, so an app can’t delete itself into a “new app” warning.</p>
+<div id="item-handle_delete_client" class="item-anchor"></div>
+
+<p><code>DELETE /authorization/register/{clientId}</code> — delete the client and
+everything it holds: its grants, authorization codes, requests and the
+launch contexts bound to it are deleted, its refresh-token families expired and its revocation epoch moved
+to now, so nothing it was issued works again, even for a client registered
+again under the id. <code>204 No Content</code>; <code>404</code> when no client has the id;
+<code>403 ServerDefinedClient</code> for a client the server defines, <code>403 HostEnsuredClient</code> for one the host ensures (the Launcher’s, the
+Authorization app’s), and <code>403 OwnClient</code> for the client the caller’s own
+token was issued to. Acquired
+through <a href="../../assembly/access-bindings.html#item-LiveClientsDeleter"><code>LiveClientsDeleter</code></a> (scope <code>wildflower/Client.d</code>), which owns
+the whole cascade; the caller’s client comes from
+<code>Authenticated&lt;LiveSessionReader&gt;</code>, which reads only the caller’s own
+claims.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_delete_client(
+    clients: Scoped&lt;LiveClientsDeleter&gt;,
+    caller: Authenticated&lt;LiveSessionReader&gt;,
+    Path(client_id): Path&lt;String&gt;,
+) -&gt; Result&lt;StatusCode, AuthorizationServerError&gt; {
+    clients.delete(caller.client_id(), &amp;client_id, Utc::now())?;
+    Ok(StatusCode::NO_CONTENT)
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/register/delete_by_id.rs#L40-L47"><code>authorization-server-rust/src/http/routes/register/delete_by_id.rs</code> lines 40–47</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The <a href="../../integration-tests/client-registration.html">Client Registration</a> tests hold these routes to registering under a presented or a minted id, reading back through the <code>registration_client_uri</code>, a registered client signing in with no change shown, filling only a seeded client’s blanks, refusing metadata outside a registration or contradicting itself and the RFCs’ error codes, ignoring unknown metadata, the input limits, no <code>PUT</code>, no caching, no route without a token, the delete cascade with a code, a device request and an access token outliving neither a delete nor a registration again, the caller’s own client, the server-defined clients, the clients the host ensures (and a preview of the launcher signing in under its client) and the three scopes.</p>
+<h2 id="httproutesbrowser_sessions"><a class="header" href="#httproutesbrowser_sessions"><code>http::routes::browser_sessions</code></a></h2>
+<div id="item-browser_sessions" class="item-anchor"></div>
+
+<p>Owner-scoped <code>/browser-sessions</code> routes — list the browsers the server has
+signed in, and revoke one. One module per route handler (<code>list_all</code>,
+<code>revoke_by_id</code>), each a documented handler; <code>openapi_router()</code> is the only
+path table.</p>
+<h3 id="openapi_router-3"><a class="header" href="#openapi_router-3"><code>openapi_router</code></a></h3>
+<div id="item-browser_sessions--openapi_router" class="item-anchor"></div>
+
+<p>The <code>/browser-sessions</code> route table: the list, and the revoke by <code>sid</code>, as
+an <code>OpenApiRouter</code> so the spec is collected from the routes that serve
+traffic.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(crate) fn openapi_router() -&gt; OpenApiRouter&lt;Arc&lt;AuthorizationServerState&gt;&gt; {
+    OpenApiRouter::new()
+        .routes(routes!(list_all::handle_list_browser_sessions))
+        .routes(routes!(revoke_by_id::handle_revoke_browser_session))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/mod.rs#L21-L25"><code>authorization-server-rust/src/http/routes/browser_sessions/mod.rs</code> lines 21–25</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="list_all-2"><a class="header" href="#list_all-2"><code>list_all</code></a></h3>
+<p><strong>Every browser signed in right now</strong>, newest first, each marked when it is the caller’s own. The <a href="../../capabilities/access/browser-sessions.html">browser sessions reader</a>’s <a href="../../capabilities/access/browser-sessions.html#item-BrowserSessionsReader--list_live"><code>list_live</code></a> gives the list. The caller’s <code>sid</code> comes from <code>Authenticated&lt;LiveSessionReader&gt;</code>, which reads only the caller’s own claims.</p>
+<div id="item-BrowserSessionBody" class="item-anchor"></div>
+
+<p>A live browser session as the Owner’s “Browsers” list reads it. Every
+column of the <code>browser_sessions</code> row but its <code>scopes</code> and <code>revoked_at</code>
+(always <code>null</code> on a live one), plus <code>heldByCaller</code>: whether the caller’s
+own token was minted under it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) struct BrowserSessionBody {
+    /// The session's id, which a revoke names.
+    sid: String,
+    /// How the browser got its session: `same_device` or `paired`.
+    kind: BrowserSessionKind,
+    /// The name the browser was given; `null` for a same-device session.
+    name: Option&lt;String&gt;,
+    /// When the browser signed in or was paired.
+    created_at: DateTime&lt;Utc&gt;,
+    /// When the session stops letting the browser start things.
+    expires_at: DateTime&lt;Utc&gt;,
+    /// When the session was last in use, to the nearest
+    /// `LAST_SEEN_RESOLUTION`.
+    last_seen_at: DateTime&lt;Utc&gt;,
+    /// Whether the caller's own token was minted under this session: revoking
+    /// it signs the caller's browser out.
+    held_by_caller: bool,
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/list_all.rs#L21-L43"><code>authorization-server-rust/src/http/routes/browser_sessions/list_all.rs</code> lines 21–43</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-BrowserSessionBody--from" class="item-anchor"></div>
+
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn from(
+    BrowserSessionView {
+        session,
+        held_by_caller,
+    }: BrowserSessionView,
+) -&gt; Self {
+    BrowserSessionBody {
+        sid: session.sid,
+        kind: session.kind,
+        name: session.name,
+        created_at: session.created_at,
+        expires_at: session.expires_at,
+        last_seen_at: session.last_seen_at,
+        held_by_caller,
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/list_all.rs#L46-L61"><code>authorization-server-rust/src/http/routes/browser_sessions/list_all.rs</code> lines 46–61</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-handle_list_browser_sessions" class="item-anchor"></div>
+
+<p><code>GET /authorization/browser-sessions</code> — every live browser session (neither revoked nor
+expired), newest first, with the caller’s own marked by the <code>sid</code> its token
+carries. Acquired through <a href="../../assembly/access-bindings.html#item-LiveBrowserSessionsReader"><code>LiveBrowserSessionsReader</code></a> (scope
+<code>wildflower/BrowserSession.r</code>); the caller’s <code>sid</code> comes from its own
+session through <a href="../../assembly/session-bindings.html#item-LiveSessionReader"><code>LiveSessionReader</code></a>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_list_browser_sessions(
+    browser_sessions: Scoped&lt;LiveBrowserSessionsReader&gt;,
+    caller: Authenticated&lt;LiveSessionReader&gt;,
+) -&gt; Result&lt;Json&lt;Vec&lt;BrowserSessionBody&gt;&gt;, AuthorizationServerError&gt; {
+    Ok(Json(
+        browser_sessions
+            .list_live(caller.sid(), Utc::now())?
+            .into_iter()
+            .map(BrowserSessionBody::from)
+            .collect(),
+    ))
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/list_all.rs#L78-L89"><code>authorization-server-rust/src/http/routes/browser_sessions/list_all.rs</code> lines 78–89</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="revoke_by_id-1"><a class="header" href="#revoke_by_id-1"><code>revoke_by_id</code></a></h3>
+<p><strong>Revoking a browser session ends everything minted under it</strong>: the browser’s own token, and every access token and refresh family an app it signed in to holds. The caller may revoke its own session, which signs that browser out. It goes through the <a href="../../capabilities/access/browser-sessions.html">browser sessions revoker</a>’s <a href="../../capabilities/access/browser-sessions.html#item-BrowserSessionsRevoker--revoke"><code>revoke</code></a>.</p>
+<div id="item-handle_revoke_browser_session" class="item-anchor"></div>
+
+<p><code>DELETE /authorization/browser-sessions/{sid}</code> — revoke a browser session, which ends
+everything minted under it: the browser’s own token, and every access
+token and refresh family an app it signed in to holds. The caller’s own
+session may be revoked, which signs that browser out. Acquired through
+<a href="../../assembly/access-bindings.html#item-LiveBrowserSessionsRevoker"><code>LiveBrowserSessionsRevoker</code></a> (scope <code>wildflower/BrowserSession.d</code>).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>pub(super) async fn handle_revoke_browser_session(
+    browser_sessions: Scoped&lt;LiveBrowserSessionsRevoker&gt;,
+    Path(sid): Path&lt;String&gt;,
+) -&gt; Result&lt;StatusCode, AuthorizationServerError&gt; {
+    browser_sessions.revoke(&amp;sid, Utc::now())?;
+    Ok(StatusCode::NO_CONTENT)
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/src/http/routes/browser_sessions/revoke_by_id.rs#L29-L35"><code>authorization-server-rust/src/http/routes/browser_sessions/revoke_by_id.rs</code> lines 29–35</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>The <a href="../../integration-tests/browser-sessions.html">Browser Sessions</a> tests hold these routes to listing live sessions, revoking one, signing out the caller’s own, ending an app authorized in a revoked session, and their scopes.</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../../authorization-server/http/routes/session-widening-routes.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../../../authorization-server/http/routes/session-routes.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../../authorization-server/http/routes/session-widening-routes.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../../../authorization-server/http/routes/session-routes.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../../../mark-09e88c2c.min.js"></script>
+        <script src="../../../searcher-09f2665d.js"></script>
+
+        <script src="../../../clipboard-1626706a.min.js"></script>
+        <script src="../../../highlight-abc7f01d.js"></script>
+        <script src="../../../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="../../../assets/mermaid-init-5ac7ee47.js"></script>
+
+
+
+    </div>
+    </body>
+</html>

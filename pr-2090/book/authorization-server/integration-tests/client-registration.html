@@ -1,0 +1,1998 @@
+<!DOCTYPE HTML>
+<html lang="en" class="navy sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Client Registration - Wildflower, Read in Order</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="The Wildflower code, read in domain order: chapters of prose with the source they explain.">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../../favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="../../favicon-8114d1fc.png">
+        <link rel="stylesheet" href="../../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../../assets/book-fa5a599e.css">
+
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../../";
+            const default_light_theme = "navy";
+            const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "../../searchindex-24aa05ae.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../../toc-8bbbedde.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('navy')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Wildflower, Read in Order</h1>
+
+                    <div class="right-buttons">
+                        <a href="../../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/wildflowerhealthio/Wildflower" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <!-- markdownlint-disable-file first-line-heading -->
+<h1 id="client-registration"><a class="header" href="#client-registration">Client Registration</a></h1>
+<p class="code-source">Covers <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs"><code>authorization-server-rust/tests/integration/client_registration.rs</code></a></p>
+
+<p>The standard way in for a <a href="../domain/client.html">client</a>: an app is added from a catalog by registering its client at <code>POST /authorization/register</code> (RFC 7591), and removed with <code>DELETE /authorization/register/{clientId}</code> (RFC 7592). <strong>A registered client is an ordinary client trusted on first use</strong>: signing in inside its registration shows the Owner no change, and stepping outside it still reaches the Owner with a warning. <strong>A registration is never widened or narrowed here</strong>: presenting metadata outside a stored <code>client_id</code>’s registration is refused and changes nothing, and presenting metadata within it only fills its blanks, an empty <code>software_id</code>, launch address or logo and a placeholder name. <strong>Deleting a client ends everything it holds</strong>, so a code or an approved device request issued before the delete is refused even once the same id is registered again. The server-defined clients are read here, never registered over or deleted, and no caller deletes its own client. <strong>The Launcher’s and the Authorization app’s clients, whose registrations the host defines at every boot, are never registered over or deleted here either</strong>, nor disabled, yet stay trusted on first use between boots: a copy of the launcher served elsewhere still signs in under the same client, with the Owner’s warning, until the next boot.</p>
+<p>The writes go through <a href="../capabilities/access/clients.html#item-ClientsRegistrar--register"><code>ClientsRegistrar::register</code></a> and <a href="../capabilities/access/clients.html#item-ClientsDeleter--delete"><code>ClientsDeleter::delete</code></a>; the read through <a href="../capabilities/access/clients.html#item-ClientsReader--get"><code>ClientsReader::get</code></a>. The file’s own helpers post the <a href="#item-catalog_metadata">catalog-style metadata</a> and call the three routes.</p>
+<h2 id="integrationclient_registration"><a class="header" href="#integrationclient_registration"><code>integration::client_registration</code></a></h2>
+<div id="item-catalog_metadata" class="item-anchor"></div>
+
+<p>A catalog entry’s client metadata for <code>client_id</code>: a public client
+returning to the shared <code>https://app.example/cb</code> redirect.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn catalog_metadata(client_id: &amp;str) -&gt; Value {
+    serde_json::json!({
+        "client_id": client_id,
+        "redirect_uris": ["https://app.example/cb"],
+        "grant_types": ["authorization_code", "refresh_token"],
+        "token_endpoint_auth_method": "none",
+        "client_name": "Catalog App",
+        "scope": "openid patient/*.rs",
+        "software_id": "catalog-entry-1",
+        "initiate_login_uri": "https://app.example/launch",
+        "logo_uri": "https://app.example/logo.png",
+    })
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L20-L32"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 20–32</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-catalog_metadata_with" class="item-anchor"></div>
+
+<p><a href="#item-catalog_metadata"><code>catalog_metadata</code></a> for <a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L13"><code>CATALOG_CLIENT_ID</code></a> with <code>fields</code> added or
+replaced.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn catalog_metadata_with(fields: &amp;Value) -&gt; Value {
+    let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    for (field, value) in fields.as_object().expect("an object of fields") {
+        metadata[field] = value.clone();
+    }
+    metadata
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L36-L42"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 36–42</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_preassigned_client_id_is_registered_and_reads_back"><a class="header" href="#a_preassigned_client_id_is_registered_and_reads_back"><code>a_preassigned_client_id_is_registered_and_reads_back</code></a></h3>
+<div id="item-a_preassigned_client_id_is_registered_and_reads_back" class="item-anchor"></div>
+
+<p>A preassigned id is registered as presented: <code>201</code> with the stored
+metadata in RFC 7591’s shape, no secret and no registration access token,
+and its <code>registration_client_uri</code> reads back the same body.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_preassigned_client_id_is_registered_and_reads_back() {
+    let (g, owner_token, db) = spin_up();
+
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = body_json(res.into_body()).await;
+    let stored = stored_client(&amp;db, CATALOG_CLIENT_ID).expect("the client is stored");
+    assert_eq!(
+        registered,
+        serde_json::json!({
+            "client_id": CATALOG_CLIENT_ID,
+            "client_id_issued_at": stored.registered_at.timestamp(),
+            "redirect_uris": ["https://app.example/cb"],
+            "grant_types": ["authorization_code", "refresh_token"],
+            "response_types": ["code"],
+            "token_endpoint_auth_method": "none",
+            "client_name": "Catalog App",
+            "scope": "openid patient/*.rs",
+            "software_id": "catalog-entry-1",
+            "initiate_login_uri": "https://app.example/launch",
+            "logo_uri": "https://app.example/logo.png",
+            "registration_client_uri":
+                format!("{SERVER_ORIGIN}/authorization/register/{CATALOG_CLIENT_ID}"),
+        }),
+    );
+    assert_eq!(stored.kind, ClientKind::Public);
+    assert_eq!(
+        stored.registration_source,
+        RegistrationSource::TrustedOnFirstUse
+    );
+
+    let res = read_registration(
+        &amp;g,
+        &amp;owner_token,
+        &amp;path_of(&amp;registered["registration_client_uri"]),
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::OK);
+    assert_eq!(body_json(res.into_body()).await, registered);
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L120-L159"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 120–159</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_client_id_is_percent_encoded_in_its_configuration_endpoint"><a class="header" href="#a_client_id_is_percent_encoded_in_its_configuration_endpoint"><code>a_client_id_is_percent_encoded_in_its_configuration_endpoint</code></a></h3>
+<div id="item-a_client_id_is_percent_encoded_in_its_configuration_endpoint" class="item-anchor"></div>
+
+<p>A <code>client_id</code> that isn’t a plain path segment is percent-encoded in its
+<code>registration_client_uri</code>, and decoded again when that URI is read.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_client_id_is_percent_encoded_in_its_configuration_endpoint() {
+    let (g, owner_token, _db) = spin_up();
+
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata("an app/v2")).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = body_json(res.into_body()).await;
+    assert_eq!(
+        registered["registration_client_uri"],
+        format!("{SERVER_ORIGIN}/authorization/register/an%20app%2Fv2"),
+    );
+
+    let res = read_registration(
+        &amp;g,
+        &amp;owner_token,
+        &amp;path_of(&amp;registered["registration_client_uri"]),
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::OK);
+    assert_eq!(body_json(res.into_body()).await["client_id"], "an app/v2");
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L164-L183"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 164–183</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_registered_client_signs_in_with_no_registration_change"><a class="header" href="#a_registered_client_signs_in_with_no_registration_change"><code>a_registered_client_signs_in_with_no_registration_change</code></a></h3>
+<div id="item-a_registered_client_signs_in_with_no_registration_change" class="item-anchor"></div>
+
+<p>A registered client signing in with its registered redirect and scopes
+shows the Owner no change to its registration: the consent prompt reads
+<code>registered</code>, not <code>new</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_registered_client_signs_in_with_no_registration_change() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+
+    let res = get_authorize(
+        &amp;g.router,
+        &amp;db.paired_browser_token,
+        &amp;authorize_query(CATALOG_CLIENT_ID, "openid%20patient/Observation.rs"),
+    )
+    .await;
+    let request_id = parked_request_id(&amp;res);
+    let consent = get_oauth_consent(&amp;g, &amp;owner_token, &amp;request_id).await;
+    assert_eq!(
+        consent["registration"],
+        serde_json::json!({ "status": "registered" })
+    );
+    assert_eq!(consent["clientName"], "Catalog App");
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L189-L207"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 189–207</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>Relies on <a href="../domain/client.html#item-PresentedClientChange--from_presented_registration"><code>PresentedClientChange::from_presented_registration</code></a>, which reads the stored row like any other.</p>
+<h3 id="a_registration_without_a_client_id_is_given_one"><a class="header" href="#a_registration_without_a_client_id_is_given_one"><code>a_registration_without_a_client_id_is_given_one</code></a></h3>
+<div id="item-a_registration_without_a_client_id_is_given_one" class="item-anchor"></div>
+
+<p>Without a <code>client_id</code> the server mints one, 32 hex characters like the
+seeded ids, and stores the client under it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_registration_without_a_client_id_is_given_one() {
+    let (g, owner_token, db) = spin_up();
+    let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    metadata
+        .as_object_mut()
+        .expect("an object")
+        .remove("client_id");
+
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = body_json(res.into_body()).await;
+    let client_id = registered["client_id"].as_str().expect("a minted id");
+    assert_eq!(client_id.len(), 32);
+    assert!(client_id.chars().all(|c| c.is_ascii_hexdigit()));
+    assert_eq!(
+        stored_client(&amp;db, client_id).map(|client| client.name),
+        Some("Catalog App".to_owned())
+    );
+    assert!(stored_client(&amp;db, CATALOG_CLIENT_ID).is_none());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L212-L231"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 212–231</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="re_registering_within_a_seeded_client_fills_only_its_software_id"><a class="header" href="#re_registering_within_a_seeded_client_fills_only_its_software_id"><code>re_registering_within_a_seeded_client_fills_only_its_software_id</code></a></h3>
+<p>A migration seeds WatchLifts’ client, so registering it again names a <code>client_id</code> that is already stored.</p>
+<div id="item-re_registering_within_a_seeded_client_fills_only_its_software_id" class="item-anchor"></div>
+
+<p>Registering again part of the metadata a migration seeded for an app, its
+redirect and its scopes in another order, is <code>200</code>
+and fills only the blank <code>software_id</code>: the seeded name, redirects, scopes
+and everything else stay. Another <code>software_id</code> afterwards is refused.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn re_registering_within_a_seeded_client_fills_only_its_software_id() {
+    const WATCH_LIFTS: &amp;str = "41525769337d543d1206bfcca47f2e99";
+    let (g, owner_token, db) = spin_up();
+    let seeded = stored_client(&amp;db, WATCH_LIFTS).expect("a migration seeds WatchLifts");
+    let mut scopes = seeded.allowed_scopes.clone();
+    scopes.reverse();
+    let metadata = serde_json::json!({
+        "client_id": WATCH_LIFTS,
+        "redirect_uris": [seeded.redirect_uris[0].as_str()],
+        "grant_types": ["authorization_code"],
+        "token_endpoint_auth_method": "none",
+        "client_name": "Renamed",
+        "scope": scopes.join(" "),
+        "software_id": "watch-lifts-catalog-entry",
+    });
+
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::OK);
+    let registered = body_json(res.into_body()).await;
+    assert_eq!(registered["software_id"], "watch-lifts-catalog-entry");
+    assert_eq!(registered["client_name"], seeded.name.as_str());
+    let filled = Client {
+        software_id: Some("watch-lifts-catalog-entry".to_owned()),
+        ..seeded
+    };
+    assert_eq!(stored_client(&amp;db, WATCH_LIFTS).as_ref(), Some(&amp;filled));
+
+    let mut repointed = metadata.clone();
+    repointed["software_id"] = serde_json::json!("another-catalog-entry");
+    let res = register(&amp;g, &amp;owner_token, &amp;repointed).await;
+    assert_eq!(res.status(), StatusCode::BAD_REQUEST);
+    assert_eq!(
+        body_json(res.into_body()).await["error"],
+        "invalid_client_metadata"
+    );
+    assert_eq!(stored_client(&amp;db, WATCH_LIFTS), Some(filled));
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L238-L274"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 238–274</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_real_name_is_never_replaced_but_a_placeholder_is"><a class="header" href="#a_real_name_is_never_replaced_but_a_placeholder_is"><code>a_real_name_is_never_replaced_but_a_placeholder_is</code></a></h3>
+<div id="item-a_real_name_is_never_replaced_but_a_placeholder_is" class="item-anchor"></div>
+
+<p>Presenting part of a seeded client’s registration under another name
+cannot rename it: a client named for real keeps its name. A placeholder
+name, the <code>client_id</code> that trust on first use gives, is replaced.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_real_name_is_never_replaced_but_a_placeholder_is() {
+    const WATCH_LIFTS: &amp;str = "41525769337d543d1206bfcca47f2e99";
+    let (g, owner_token, db) = spin_up();
+    let seeded = stored_client(&amp;db, WATCH_LIFTS).expect("a migration seeds WatchLifts");
+    let metadata = serde_json::json!({
+        "client_id": WATCH_LIFTS,
+        "redirect_uris": [seeded.redirect_uris[0].as_str()],
+        "grant_types": ["authorization_code"],
+        "token_endpoint_auth_method": "none",
+        "client_name": "Plots",
+        "scope": "openid",
+    });
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::OK);
+    assert_eq!(stored_client(&amp;db, WATCH_LIFTS), Some(seeded));
+
+    let mut unnamed = catalog_metadata(CATALOG_CLIENT_ID);
+    unnamed
+        .as_object_mut()
+        .expect("an object")
+        .remove("client_name");
+    let res = register(&amp;g, &amp;owner_token, &amp;unnamed).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    assert_eq!(
+        body_json(res.into_body()).await["client_name"],
+        CATALOG_CLIENT_ID
+    );
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::OK);
+    assert_eq!(
+        body_json(res.into_body()).await["client_name"],
+        "Catalog App"
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L280-L313"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 280–313</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="re_registering_other_metadata_is_refused_and_changes_nothing"><a class="header" href="#re_registering_other_metadata_is_refused_and_changes_nothing"><code>re_registering_other_metadata_is_refused_and_changes_nothing</code></a></h3>
+<div id="item-re_registering_other_metadata_is_refused_and_changes_nothing" class="item-anchor"></div>
+
+<p>A registration naming a stored client that steps outside its
+registration, by a redirect, a scope its scopes don’t cover or a grant
+type, is <code>400 invalid_client_metadata</code>, and the row is left exactly as it
+was. One inside it is <code>200</code> and leaves the row as it was too.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn re_registering_other_metadata_is_refused_and_changes_nothing() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = stored_client(&amp;db, CATALOG_CLIENT_ID).expect("stored");
+
+    for (field, value) in [
+        (
+            "redirect_uris",
+            serde_json::json!(["https://elsewhere.example/cb"]),
+        ),
+        (
+            "redirect_uris",
+            serde_json::json!(["https://app.example/cb", "https://elsewhere.example/cb"]),
+        ),
+        ("scope", serde_json::json!("openid patient/*.cruds")),
+        ("scope", serde_json::json!("openid launch")),
+        (
+            "grant_types",
+            serde_json::json!([
+                "authorization_code",
+                "refresh_token",
+                "urn:ietf:params:oauth:grant-type:device_code"
+            ]),
+        ),
+    ] {
+        let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+        metadata["client_name"] = serde_json::json!("Renamed");
+        metadata[field] = value.clone();
+        let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+        assert_eq!(res.status(), StatusCode::BAD_REQUEST, "{field}: {value}");
+        assert_eq!(
+            body_json(res.into_body()).await["error"],
+            "invalid_client_metadata",
+            "{field}: {value}"
+        );
+        assert_eq!(
+            stored_client(&amp;db, CATALOG_CLIENT_ID).as_ref(),
+            Some(&amp;registered),
+            "{field}: {value}"
+        );
+    }
+
+    for (field, value) in [
+        ("scope", serde_json::json!("openid")),
+        ("scope", serde_json::json!("patient/Observation.rs")),
+        ("grant_types", serde_json::json!(["authorization_code"])),
+    ] {
+        let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+        metadata[field] = value.clone();
+        let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+        assert_eq!(res.status(), StatusCode::OK, "{field}: {value}");
+        assert_eq!(
+            stored_client(&amp;db, CATALOG_CLIENT_ID).as_ref(),
+            Some(&amp;registered),
+            "{field}: {value}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L320-L378"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 320–378</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="metadata_the_server_cannot_register_is_refused_with_the_rfc_codes"><a class="header" href="#metadata_the_server_cannot_register_is_refused_with_the_rfc_codes"><code>metadata_the_server_cannot_register_is_refused_with_the_rfc_codes</code></a></h3>
+<div id="item-metadata_the_server_cannot_register_is_refused_with_the_rfc_codes" class="item-anchor"></div>
+
+<p>Only public clients are registered: a <code>token_endpoint_auth_method</code> other
+than <code>none</code>, or none at all (RFC 7591’s default is <code>client_secret_basic</code>),
+is <code>400 invalid_client_metadata</code>, as is a <code>client_id</code>, <code>software_id</code> or
+<code>client_name</code> too long or holding a control character, a <code>client_id</code> or
+<code>client_name</code> holding a bidirectional formatting character, a <code>client_id</code>
+that is a dot segment, an <code>initiate_login_uri</code> that isn’t <code>https</code> or loopback
+<code>http</code> without a fragment, a <code>logo_uri</code> that isn’t <code>https</code>, a <code>scope</code> too
+long, or a field of the wrong type; a
+missing or malformed redirect URI, one in an app’s own scheme, one with a
+fragment, plain <code>http</code> to a host that isn’t loopback, or more than 20 is
+<code>400 invalid_redirect_uri</code>. Nothing is stored either way.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn metadata_the_server_cannot_register_is_refused_with_the_rfc_codes() {
+    let (g, owner_token, db) = spin_up();
+
+    for (field, value, error) in [
+        (
+            "token_endpoint_auth_method",
+            Some(serde_json::json!("client_secret_basic")),
+            "invalid_client_metadata",
+        ),
+        (
+            "token_endpoint_auth_method",
+            Some(serde_json::json!("private_key_jwt")),
+            "invalid_client_metadata",
+        ),
+        (
+            "token_endpoint_auth_method",
+            None,
+            "invalid_client_metadata",
+        ),
+        (
+            "grant_types",
+            Some(serde_json::json!(["client_credentials"])),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_id",
+            Some(serde_json::json!(" ")),
+            "invalid_client_metadata",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!([])),
+            "invalid_redirect_uri",
+        ),
+        ("redirect_uris", None, "invalid_redirect_uri"),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(["/cb"])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "initiate_login_uri",
+            Some(serde_json::json!("http://app.example/launch")),
+            "invalid_client_metadata",
+        ),
+        (
+            "initiate_login_uri",
+            Some(serde_json::json!("https://app.example/launch#top")),
+            "invalid_client_metadata",
+        ),
+        (
+            "initiate_login_uri",
+            Some(serde_json::json!("javascript:alert(1)")),
+            "invalid_client_metadata",
+        ),
+        (
+            "logo_uri",
+            Some(serde_json::json!("http://localhost/logo.png")),
+            "invalid_client_metadata",
+        ),
+        (
+            "logo_uri",
+            Some(serde_json::json!("data:image/svg+xml,&lt;svg/&gt;")),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_id",
+            Some(serde_json::json!(".")),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_id",
+            Some(serde_json::json!("..")),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_id",
+            Some(serde_json::json!("app\u{202E}di")),
+            "invalid_client_metadata",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!("https://app.example/cb")),
+            "invalid_client_metadata",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(null)),
+            "invalid_client_metadata",
+        ),
+        (
+            "scope",
+            Some(serde_json::json!(["openid"])),
+            "invalid_client_metadata",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(["exampleapp://oauth_redirect"])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(["ftp://app.example/cb"])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(["https://app.example/cb#fragment"])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(["http://app.example/cb"])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!(["http://192.168.1.20/cb"])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!([
+                "https://app.example/cb",
+                "http://localhost.example/cb"
+            ])),
+            "invalid_redirect_uri",
+        ),
+        (
+            "client_id",
+            Some(serde_json::json!("a".repeat(256))),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_id",
+            Some(serde_json::json!("app\nid")),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_name",
+            Some(serde_json::json!("n".repeat(101))),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_name",
+            Some(serde_json::json!("Catalog\u{7}App")),
+            "invalid_client_metadata",
+        ),
+        (
+            "client_name",
+            Some(serde_json::json!("Catalog\u{202E}ppA")),
+            "invalid_client_metadata",
+        ),
+        (
+            "software_id",
+            Some(serde_json::json!("s".repeat(256))),
+            "invalid_client_metadata",
+        ),
+        (
+            "software_id",
+            Some(serde_json::json!("entry\tid")),
+            "invalid_client_metadata",
+        ),
+        (
+            "scope",
+            Some(serde_json::json!("openid ".repeat(600))),
+            "invalid_client_metadata",
+        ),
+        (
+            "redirect_uris",
+            Some(serde_json::json!((0..21)
+                .map(|n| format!("https://app.example/cb{n}"))
+                .collect::&lt;Vec&lt;_&gt;&gt;())),
+            "invalid_redirect_uri",
+        ),
+    ] {
+        let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+        let fields = metadata.as_object_mut().expect("an object");
+        match &amp;value {
+            Some(value) =&gt; fields.insert(field.to_owned(), value.clone()),
+            None =&gt; fields.remove(field),
+        };
+        let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+        assert_eq!(res.status(), StatusCode::BAD_REQUEST, "{field}: {value:?}");
+        let body = body_json(res.into_body()).await;
+        assert_eq!(body["error"], error, "{field}: {value:?}");
+        assert!(body["error_description"].is_string(), "{field}: {value:?}");
+        assert!(
+            stored_client(&amp;db, CATALOG_CLIENT_ID).is_none(),
+            "{field}: {value:?}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L392-L584"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 392–584</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_body_that_is_not_json_is_refused_with_the_rfc_code"><a class="header" href="#a_body_that_is_not_json_is_refused_with_the_rfc_code"><code>a_body_that_is_not_json_is_refused_with_the_rfc_code</code></a></h3>
+<div id="item-a_body_that_is_not_json_is_refused_with_the_rfc_code" class="item-anchor"></div>
+
+<p>A body that isn’t JSON is <code>400 invalid_client_metadata</code> in RFC 7591’s
+shape, like metadata of the wrong type.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_body_that_is_not_json_is_refused_with_the_rfc_code() {
+    let (g, owner_token, _db) = spin_up();
+    let res = g
+        .router
+        .clone()
+        .oneshot(build_request(
+            Request::post("/authorization/register")
+                .header("host", "127.0.0.1")
+                .header("authorization", format!("Bearer {owner_token}"))
+                .header("content-type", "application/json"),
+            Body::from("{"),
+        ))
+        .await
+        .expect("oneshot");
+    assert_eq!(res.status(), StatusCode::BAD_REQUEST);
+    assert_eq!(
+        body_json(res.into_body()).await["error"],
+        "invalid_client_metadata"
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L589-L608"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 589–608</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="an_inconsistent_registration_is_refused"><a class="header" href="#an_inconsistent_registration_is_refused"><code>an_inconsistent_registration_is_refused</code></a></h3>
+<div id="item-an_inconsistent_registration_is_refused" class="item-anchor"></div>
+
+<p>Metadata whose fields contradict each other is <code>400 invalid_client_metadata</code> (RFC 7591 §2.1), and nothing is stored: grant
+types that never get a first token, response types the grant types don’t
+imply, or <code>offline_access</code> without the <code>refresh_token</code> grant type, whether
+left out or sent without it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn an_inconsistent_registration_is_refused() {
+    const DEVICE_CODE: &amp;str = "urn:ietf:params:oauth:grant-type:device_code";
+    let (g, owner_token, db) = spin_up();
+    for inconsistent in [
+        serde_json::json!({ "grant_types": [] }),
+        serde_json::json!({ "grant_types": ["refresh_token"] }),
+        serde_json::json!({ "response_types": ["token"] }),
+        serde_json::json!({ "response_types": ["code", "token"] }),
+        serde_json::json!({ "response_types": [] }),
+        serde_json::json!({ "grant_types": [DEVICE_CODE], "response_types": ["code"] }),
+        serde_json::json!({ "grant_types": null, "scope": "openid offline_access" }),
+        serde_json::json!({
+            "grant_types": ["authorization_code"],
+            "scope": "openid offline_access",
+        }),
+    ] {
+        let metadata = catalog_metadata_with(&amp;inconsistent);
+        let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+        assert_eq!(res.status(), StatusCode::BAD_REQUEST, "{inconsistent}");
+        assert_eq!(
+            body_json(res.into_body()).await["error"],
+            "invalid_client_metadata",
+            "{inconsistent}"
+        );
+        assert!(
+            stored_client(&amp;db, CATALOG_CLIENT_ID).is_none(),
+            "{inconsistent}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L616-L645"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 616–645</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="response_types_are_the_ones_the_grant_types_imply"><a class="header" href="#response_types_are_the_ones_the_grant_types_imply"><code>response_types_are_the_ones_the_grant_types_imply</code></a></h3>
+<div id="item-response_types_are_the_ones_the_grant_types_imply" class="item-anchor"></div>
+
+<p>The response types the grant types imply are accepted, and answered
+whether they were sent or not: <code>code</code> for a client that signs in through
+the browser, none for one that only uses the device flow.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn response_types_are_the_ones_the_grant_types_imply() {
+    const DEVICE_CODE: &amp;str = "urn:ietf:params:oauth:grant-type:device_code";
+    let (g, owner_token, _db) = spin_up();
+    for (client_id, consistent, response_types) in [
+        (
+            "browser-app",
+            serde_json::json!({ "response_types": ["code"] }),
+            serde_json::json!(["code"]),
+        ),
+        (
+            "offline-app",
+            serde_json::json!({ "scope": "openid offline_access" }),
+            serde_json::json!(["code"]),
+        ),
+        (
+            "device",
+            serde_json::json!({ "grant_types": [DEVICE_CODE], "response_types": [] }),
+            serde_json::json!([]),
+        ),
+        (
+            "device-sending-none",
+            serde_json::json!({ "grant_types": [DEVICE_CODE] }),
+            serde_json::json!([]),
+        ),
+    ] {
+        let mut metadata = catalog_metadata_with(&amp;consistent);
+        metadata["client_id"] = serde_json::json!(client_id);
+        metadata["software_id"] = serde_json::json!(client_id);
+        let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+        assert_eq!(res.status(), StatusCode::CREATED, "{client_id}");
+        assert_eq!(
+            body_json(res.into_body()).await["response_types"],
+            response_types,
+            "{client_id}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L651-L687"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 651–687</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="unknown_metadata_is_ignored"><a class="header" href="#unknown_metadata_is_ignored"><code>unknown_metadata_is_ignored</code></a></h3>
+<div id="item-unknown_metadata_is_ignored" class="item-anchor"></div>
+
+<p>Metadata this server doesn’t use is ignored, as RFC 7591 §2 requires: the
+client is registered, and the answer doesn’t repeat it.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn unknown_metadata_is_ignored() {
+    let (g, owner_token, _db) = spin_up();
+    let metadata = catalog_metadata_with(&amp;serde_json::json!({
+        "policy_uri": "https://app.example/privacy",
+        "contacts": ["support@app.example"],
+        "example_extension": { "nested": true },
+    }));
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = body_json(res.into_body()).await;
+    for unknown in ["policy_uri", "contacts", "example_extension"] {
+        assert!(registered.get(unknown).is_none(), "{unknown}");
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L692-L705"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 692–705</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="omitted_grant_types_are_authorization_code_alone"><a class="header" href="#omitted_grant_types_are_authorization_code_alone"><code>omitted_grant_types_are_authorization_code_alone</code></a></h3>
+<div id="item-omitted_grant_types_are_authorization_code_alone" class="item-anchor"></div>
+
+<p>A registration that omits <code>grant_types</code> gets <code>authorization_code</code> alone,
+RFC 7591 §2’s default.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn omitted_grant_types_are_authorization_code_alone() {
+    let (g, owner_token, db) = spin_up();
+    let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    metadata
+        .as_object_mut()
+        .expect("an object")
+        .remove("grant_types");
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    assert_eq!(
+        body_json(res.into_body()).await["grant_types"],
+        serde_json::json!(["authorization_code"])
+    );
+    assert_eq!(
+        stored_client(&amp;db, CATALOG_CLIENT_ID).map(|client| client.allowed_grant_types),
+        Some(vec![AllowedGrantType::AuthorizationCode])
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L710-L727"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 710–727</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="the_largest_metadata_within_the_limits_is_registered"><a class="header" href="#the_largest_metadata_within_the_limits_is_registered"><code>the_largest_metadata_within_the_limits_is_registered</code></a></h3>
+<div id="item-the_largest_metadata_within_the_limits_is_registered" class="item-anchor"></div>
+
+<p>The longest <code>client_id</code>, <code>client_name</code> and <code>software_id</code>, and the most
+redirect URIs, the endpoint takes are registered.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn the_largest_metadata_within_the_limits_is_registered() {
+    let (g, owner_token, db) = spin_up();
+    let client_id = "a".repeat(255);
+    let mut metadata = catalog_metadata(&amp;client_id);
+    metadata["client_name"] = serde_json::json!("n".repeat(100));
+    metadata["software_id"] = serde_json::json!("s".repeat(255));
+    metadata["redirect_uris"] = serde_json::json!((0..20)
+        .map(|n| format!("https://app.example/cb{n}"))
+        .collect::&lt;Vec&lt;_&gt;&gt;());
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    assert!(stored_client(&amp;db, &amp;client_id).is_some());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1474-L1486"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1474–1486</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="updating_a_registration_is_method_not_allowed"><a class="header" href="#updating_a_registration_is_method_not_allowed"><code>updating_a_registration_is_method_not_allowed</code></a></h3>
+<div id="item-updating_a_registration_is_method_not_allowed" class="item-anchor"></div>
+
+<p><code>PUT</code> on a configuration endpoint is <code>405</code>: a registration is never
+updated (RFC 7592 §2.2 is optional).</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn updating_a_registration_is_method_not_allowed() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = stored_client(&amp;db, CATALOG_CLIENT_ID);
+
+    let res = g
+        .router
+        .clone()
+        .oneshot(build_request(
+            Request::put(format!("/authorization/register/{CATALOG_CLIENT_ID}"))
+                .header("host", "127.0.0.1")
+                .header("authorization", format!("Bearer {owner_token}"))
+                .header("content-type", "application/json"),
+            Body::from(catalog_metadata(CATALOG_CLIENT_ID).to_string()),
+        ))
+        .await
+        .expect("oneshot");
+    assert_eq!(res.status(), StatusCode::METHOD_NOT_ALLOWED);
+    assert_eq!(stored_client(&amp;db, CATALOG_CLIENT_ID), registered);
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L732-L752"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 732–752</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="registration_responses_are_cache_suppressed"><a class="header" href="#registration_responses_are_cache_suppressed"><code>registration_responses_are_cache_suppressed</code></a></h3>
+<div id="item-registration_responses_are_cache_suppressed" class="item-anchor"></div>
+
+<p>Every answer of the registration routes is <code>Cache-Control: no-store</code>, as
+RFC 7591 §3.2.1 and RFC 7592 §3 show theirs: a client created, one already
+registered, a refusal, a read and a delete.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn registration_responses_are_cache_suppressed() {
+    let (g, owner_token, _db) = spin_up();
+    let metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    let path = format!("/authorization/register/{CATALOG_CLIENT_ID}");
+
+    let created = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(created.status(), StatusCode::CREATED);
+    assert_cache_suppressed(&amp;created, "a created client");
+    let already_registered = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(already_registered.status(), StatusCode::OK);
+    assert_cache_suppressed(&amp;already_registered, "an already registered client");
+    let refused = register(&amp;g, &amp;owner_token, &amp;serde_json::json!({})).await;
+    assert_eq!(refused.status(), StatusCode::BAD_REQUEST);
+    assert_cache_suppressed(&amp;refused, "a refused registration");
+    let read = read_registration(&amp;g, &amp;owner_token, &amp;path).await;
+    assert_eq!(read.status(), StatusCode::OK);
+    assert_cache_suppressed(&amp;read, "a read registration");
+    let deleted = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(deleted.status(), StatusCode::NO_CONTENT);
+    assert_cache_suppressed(&amp;deleted, "a deleted client");
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L758-L778"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 758–778</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="deleting_a_client_ends_its_grants_and_tokens"><a class="header" href="#deleting_a_client_ends_its_grants_and_tokens"><code>deleting_a_client_ends_its_grants_and_tokens</code></a></h3>
+<div id="item-deleting_a_client_ends_its_grants_and_tokens" class="item-anchor"></div>
+
+<p>Deleting a client ends everything it holds: its grant and the launch bound
+to it are deleted, its refresh token is refused at <code>/oauth/token</code> (the client is unknown there
+now), its access tokens fall under its revocation epoch, and its
+configuration endpoint is a <code>404</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn deleting_a_client_ends_its_grants_and_tokens() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    authorize_and_approve(
+        &amp;g,
+        &amp;owner_token,
+        &amp;db.paired_browser_token,
+        CATALOG_CLIENT_ID,
+        "openid",
+        r#"{"approvedScopes":["openid"],"patientLimit":{"kind":"patients","ids":[]},"acknowledgedRegistrationChange":false,"acknowledgedPatientAccessWidening":false}"#,
+    )
+    .await;
+    let store = store_handle(&amp;db);
+    let grants_of_client = || {
+        store
+            .read(|tx| tx.all_grants())
+            .expect("read grants")
+            .into_iter()
+            .filter(|grant| grant.client_id() == CATALOG_CLIENT_ID)
+            .count()
+    };
+    assert_eq!(grants_of_client(), 1, "the approval recorded a grant");
+    plant_refresh_token(
+        &amp;store,
+        "catalog-refresh",
+        CATALOG_CLIENT_ID,
+        Utc::now() + Duration::days(7),
+    );
+
+    store
+        .write(|tx| {
+            tx.insert_launch_context(&amp;LaunchContext::for_client(
+                "catalog-launch".to_owned(),
+                CATALOG_CLIENT_ID,
+                Some("patient-1".to_owned()),
+                Utc::now(),
+            ))
+        })
+        .expect("plant a launch bound to the client");
+
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::NO_CONTENT);
+
+    assert_eq!(grants_of_client(), 0, "the grant is gone");
+    assert_eq!(
+        store
+            .read(|tx| tx.launch_context_by_nonce("catalog-launch"))
+            .expect("read the launch"),
+        None,
+        "the launch bound to the client is gone"
+    );
+    assert!(stored_client(&amp;db, CATALOG_CLIENT_ID).is_none());
+    let res = post_form(
+        &amp;g.router,
+        "/oauth/token",
+        "grant_type=refresh_token&amp;refresh_token=catalog-refresh&amp;client_id=catalog-app",
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::UNAUTHORIZED);
+    assert_eq!(body_json(res.into_body()).await["error"], "invalid_client");
+    let (_token, family) = store
+        .read(|tx| tx.refresh_token_with_family_by_hash(&amp;token_storage_hash("catalog-refresh")))
+        .expect("read the family")
+        .expect("the family row is kept");
+    assert!(family.expires_at &lt;= Utc::now(), "the family has ended");
+    assert!(
+        revocation_store_handle(&amp;db)
+            .is_revoked(
+                None,
+                Some(Utc::now() - Duration::minutes(1)),
+                CATALOG_CLIENT_ID
+            )
+            .expect("read the revocation store"),
+        "an access token issued before the delete is revoked"
+    );
+    let res = read_registration(
+        &amp;g,
+        &amp;owner_token,
+        &amp;format!("/authorization/register/{CATALOG_CLIENT_ID}"),
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::NOT_FOUND);
+    assert_eq!(
+        body_json(res.into_body()).await,
+        serde_json::json!({ "error": "ClientNotFound", "clientId": CATALOG_CLIENT_ID }),
+    );
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(
+        res.status(),
+        StatusCode::NOT_FOUND,
+        "a second delete misses"
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L925-L1018"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 925–1018</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<p>Relies on <a href="../authority/authenticated-client.html#item-AuthenticatedClient--authenticate"><code>AuthenticatedClient::authenticate</code></a>, which turns down a client with no row.</p>
+<h3 id="a_deleted_clients_access_token_is_refused"><a class="header" href="#a_deleted_clients_access_token_is_refused"><code>a_deleted_clients_access_token_is_refused</code></a></h3>
+<div id="item-a_deleted_clients_access_token_is_refused" class="item-anchor"></div>
+
+<p>An access token the client was issued at <code>/oauth/token</code> passes the gate
+until the client is deleted, and is a <code>401</code> afterwards, even once the id is
+registered again.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_deleted_clients_access_token_is_refused() {
+    let (g, owner_token, db) = spin_up();
+    let metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    plant_authorization_code(
+        &amp;store_handle(&amp;db),
+        &amp;db.paired_browser_sid,
+        CATALOG_CLIENT_ID,
+        &amp;Url::parse("https://app.example/cb").expect("a redirect"),
+        &amp;["wildflower/Grant.r"],
+        "code",
+        Utc::now() + Duration::minutes(1),
+    );
+    let res = post_form(
+        &amp;g.router,
+        "/oauth/token",
+        "grant_type=authorization_code&amp;client_id=catalog-app&amp;code=code&amp;\
+         code_verifier=verifierverifierverifierverifierverifierabc&amp;\
+         redirect_uri=https%3A%2F%2Fapp.example%2Fcb",
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::OK);
+    let access_token = body_json(res.into_body()).await["access_token"]
+        .as_str()
+        .expect("an access token")
+        .to_owned();
+    let gate_status = || async {
+        g.router
+            .clone()
+            .oneshot(owner_grants_probe(&amp;access_token))
+            .await
+            .expect("oneshot")
+            .status()
+    };
+    assert_eq!(gate_status().await, StatusCode::OK);
+
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::NO_CONTENT);
+    assert_eq!(gate_status().await, StatusCode::UNAUTHORIZED);
+
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    assert_eq!(gate_status().await, StatusCode::UNAUTHORIZED);
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L811-L855"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 811–855</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_deleted_client_reaches_the_owner_as_a_new_app"><a class="header" href="#a_deleted_client_reaches_the_owner_as_a_new_app"><code>a_deleted_client_reaches_the_owner_as_a_new_app</code></a></h3>
+<p>Trust on first use decides this, not the delete: an id with no row is one the server has never seen.</p>
+<div id="item-a_deleted_client_reaches_the_owner_as_a_new_app" class="item-anchor"></div>
+
+<p>A deleted client can still ask at <code>/oauth/authorize</code>, where RFC 7592 §2.3
+has its id refused: trust on first use sends the request to the Owner as a
+<code>new</code> app’s, with nothing of the deleted registration, and no code is
+issued without their approval.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_deleted_client_reaches_the_owner_as_a_new_app() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    authorize_and_approve(
+        &amp;g,
+        &amp;owner_token,
+        &amp;db.paired_browser_token,
+        CATALOG_CLIENT_ID,
+        "openid",
+        r#"{"approvedScopes":["openid"],"patientLimit":{"kind":"patients","ids":[]},"acknowledgedRegistrationChange":false,"acknowledgedPatientAccessWidening":false}"#,
+    )
+    .await;
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::NO_CONTENT);
+
+    let res = get_authorize(
+        &amp;g.router,
+        &amp;db.paired_browser_token,
+        &amp;authorize_query(CATALOG_CLIENT_ID, "openid"),
+    )
+    .await;
+    let consent = get_oauth_consent(&amp;g, &amp;owner_token, &amp;parked_request_id(&amp;res)).await;
+    assert_eq!(
+        consent["registration"],
+        serde_json::json!({ "status": "new" })
+    );
+    assert_eq!(consent["clientName"], CATALOG_CLIENT_ID);
+    assert!(stored_client(&amp;db, CATALOG_CLIENT_ID).is_none());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L862-L891"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 862–891</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_client_registered_again_is_not_disabled"><a class="header" href="#a_client_registered_again_is_not_disabled"><code>a_client_registered_again_is_not_disabled</code></a></h3>
+<div id="item-a_client_registered_again_is_not_disabled" class="item-anchor"></div>
+
+<p>A disable goes with the client it was set on: a disabled client deleted
+and registered again is enabled.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_client_registered_again_is_not_disabled() {
+    let (g, owner_token, db) = spin_up();
+    let metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    disable_client(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID, Utc::now()).await;
+    let is_disabled = || {
+        stored_client(&amp;db, CATALOG_CLIENT_ID)
+            .expect("stored")
+            .disabled_at
+            .is_some()
+    };
+    assert!(is_disabled());
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::OK);
+    assert!(is_disabled(), "registering alone leaves the disable");
+
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::NO_CONTENT);
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    assert!(!is_disabled());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L896-L918"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 896–918</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_code_issued_before_a_delete_is_refused_after_re_registering"><a class="header" href="#a_code_issued_before_a_delete_is_refused_after_re_registering"><code>a_code_issued_before_a_delete_is_refused_after_re_registering</code></a></h3>
+<p>Removing an app and adding it again is a delete and a registration under the same id, so what the first client was issued must not reach the second.</p>
+<div id="item-a_code_issued_before_a_delete_is_refused_after_re_registering" class="item-anchor"></div>
+
+<p>Delete, then register the same id again, as removing and adding an app
+does: the authorization code issued before the delete is refused, though
+the id is registered again.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_code_issued_before_a_delete_is_refused_after_re_registering() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    plant_authorization_code(
+        &amp;store_handle(&amp;db),
+        &amp;db.paired_browser_sid,
+        CATALOG_CLIENT_ID,
+        &amp;Url::parse("https://app.example/cb").expect("a redirect"),
+        &amp;["openid"],
+        "code-before-delete",
+        Utc::now() + Duration::minutes(1),
+    );
+
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::NO_CONTENT);
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+
+    let res = post_form(
+        &amp;g.router,
+        "/oauth/token",
+        "grant_type=authorization_code&amp;client_id=catalog-app&amp;code=code-before-delete&amp;\
+         code_verifier=verifierverifierverifierverifierverifierabc&amp;\
+         redirect_uri=https%3A%2F%2Fapp.example%2Fcb",
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::BAD_REQUEST);
+    assert_eq!(body_json(res.into_body()).await["error"], "invalid_grant");
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1492-L1521"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1492–1521</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_device_request_approved_before_a_delete_is_refused_after_re_registering"><a class="header" href="#a_device_request_approved_before_a_delete_is_refused_after_re_registering"><code>a_device_request_approved_before_a_delete_is_refused_after_re_registering</code></a></h3>
+<div id="item-a_device_request_approved_before_a_delete_is_refused_after_re_registering" class="item-anchor"></div>
+
+<p>Delete, then register the same id again: a device request the Owner
+approved before the delete is refused, though the id is registered again.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_device_request_approved_before_a_delete_is_refused_after_re_registering() {
+    let (g, owner_token, db) = spin_up();
+    let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    metadata["grant_types"] = serde_json::json!(["urn:ietf:params:oauth:grant-type:device_code"]);
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    plant_device_request(
+        &amp;store_handle(&amp;db),
+        CATALOG_CLIENT_ID,
+        "device-before-delete",
+        &amp;["openid"],
+        RequestStatus::Approved,
+        Utc::now() + Duration::minutes(5),
+    );
+
+    let res = delete_registration(&amp;g, &amp;owner_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::NO_CONTENT);
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+
+    let res = post_form(
+        &amp;g.router,
+        "/oauth/token",
+        "grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Adevice_code&amp;\
+         client_id=catalog-app&amp;device_code=device-before-delete",
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::BAD_REQUEST);
+    assert_eq!(body_json(res.into_body()).await["error"], "invalid_grant");
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1526-L1555"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1526–1555</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_caller_cannot_delete_its_own_client"><a class="header" href="#a_caller_cannot_delete_its_own_client"><code>a_caller_cannot_delete_its_own_client</code></a></h3>
+<div id="item-a_caller_cannot_delete_its_own_client" class="item-anchor"></div>
+
+<p>A caller can’t delete the client its own token was issued to: <code>403 OwnClient</code>, and the client stays.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_caller_cannot_delete_its_own_client() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let own_token = mint_client_token(&amp;db, CATALOG_CLIENT_ID, &amp;["wildflower/Client.d"]);
+
+    let res = delete_registration(&amp;g, &amp;own_token, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::FORBIDDEN);
+    assert_eq!(
+        body_json(res.into_body()).await,
+        serde_json::json!({ "error": "OwnClient", "clientId": CATALOG_CLIENT_ID }),
+    );
+    assert!(stored_client(&amp;db, CATALOG_CLIENT_ID).is_some());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1560-L1573"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1560–1573</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_server_defined_client_is_read_but_never_registered_over_or_deleted"><a class="header" href="#a_server_defined_client_is_read_but_never_registered_over_or_deleted"><code>a_server_defined_client_is_read_but_never_registered_over_or_deleted</code></a></h3>
+<div id="item-a_server_defined_client_is_read_but_never_registered_over_or_deleted" class="item-anchor"></div>
+
+<p>The clients the server defines can be read here, but a registration
+naming one or a delete of one is <code>403 ServerDefinedClient</code>, and the row
+stays as it was.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_server_defined_client_is_read_but_never_registered_over_or_deleted() {
+    let (g, owner_token, db) = spin_up();
+
+    for client_id in [
+        WILDFLOWER_HOST_APP_CLIENT_ID,
+        BROWSER_SESSION_CLIENT_ID,
+        FHIR_UI_CLIENT_ID,
+    ] {
+        let seeded = stored_client(&amp;db, client_id).expect("seeded at boot");
+        let refused = serde_json::json!({ "error": "ServerDefinedClient", "clientId": client_id });
+
+        let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(client_id)).await;
+        assert_eq!(res.status(), StatusCode::FORBIDDEN, "{client_id}");
+        assert_eq!(body_json(res.into_body()).await, refused);
+        let res = delete_registration(&amp;g, &amp;owner_token, client_id).await;
+        assert_eq!(res.status(), StatusCode::FORBIDDEN, "{client_id}");
+        assert_eq!(body_json(res.into_body()).await, refused);
+        assert_eq!(stored_client(&amp;db, client_id), Some(seeded), "{client_id}");
+
+        let res = read_registration(
+            &amp;g,
+            &amp;owner_token,
+            &amp;format!("/authorization/register/{client_id}"),
+        )
+        .await;
+        assert_eq!(res.status(), StatusCode::OK, "{client_id}");
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1024-L1051"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1024–1051</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="each_registration_route_refuses_a_request_without_a_token"><a class="header" href="#each_registration_route_refuses_a_request_without_a_token"><code>each_registration_route_refuses_a_request_without_a_token</code></a></h3>
+<div id="item-each_registration_route_refuses_a_request_without_a_token" class="item-anchor"></div>
+
+<p>Each registration route is behind the session gate: without a token, a
+<code>401</code>, and nothing is written.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn each_registration_route_refuses_a_request_without_a_token() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = stored_client(&amp;db, CATALOG_CLIENT_ID);
+    let configuration_endpoint = format!("/authorization/register/{CATALOG_CLIENT_ID}");
+
+    for (request, body) in [
+        (
+            Request::post("/authorization/register").header("content-type", "application/json"),
+            Body::from(catalog_metadata("another-app").to_string()),
+        ),
+        (Request::get(&amp;configuration_endpoint), Body::empty()),
+        (Request::delete(&amp;configuration_endpoint), Body::empty()),
+    ] {
+        let request = build_request(request.header("host", "127.0.0.1"), body);
+        let route = format!("{} {}", request.method(), request.uri());
+        let res = g.router.clone().oneshot(request).await.expect("oneshot");
+        assert_eq!(res.status(), StatusCode::UNAUTHORIZED, "{route}");
+    }
+    assert!(stored_client(&amp;db, "another-app").is_none());
+    assert_eq!(stored_client(&amp;db, CATALOG_CLIENT_ID), registered);
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L783-L805"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 783–805</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_server_defines_its_launcher_s_and_authorization_app_s_clients"><a class="header" href="#a_server_defines_its_launcher_s_and_authorization_app_s_clients"><code>a_server_defines_its_launcher_s_and_authorization_app_s_clients</code></a></h3>
+<div id="item-sign_in_query" class="item-anchor"></div>
+
+<p>The sign-in request of <code>client_id</code>, asking for <code>scope_query</code> and
+returning to <code>redirect_uri</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>fn sign_in_query(client_id: &amp;str, scope_query: &amp;str, redirect_uri: &amp;str) -&gt; String {
+    let challenge = compute_code_challenge(CODE_VERIFIER);
+    let redirect_uri: String =
+        url::form_urlencoded::byte_serialize(redirect_uri.as_bytes()).collect();
+    format!(
+        "response_type=code&amp;code_challenge_method=S256&amp;client_id={client_id}&amp;\
+         scope={scope_query}&amp;code_challenge={challenge}&amp;redirect_uri={redirect_uri}&amp;state=xyz"
+    )
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1055-L1063"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1055–1063</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-LAUNCHER_SCOPE_QUERY" class="item-anchor"></div>
+
+<p>Part of what the launcher asks for: all within its registration, and all
+held by <code>TestDb::paired_browser_token</code>’s session.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>const LAUNCHER_SCOPE_QUERY: &amp;str = "launch%20wildflower/launch%20system/*.cruds";
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1067"><code>authorization-server-rust/tests/integration/client_registration.rs</code> line 1067</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-LAUNCHER_ROOT" class="item-anchor"></div>
+
+<p>The redirect the launcher at <a href="test-fixtures.html#item-LAUNCHER_URL"><code>LAUNCHER_URL</code></a> presents: the folder of its
+path, which has no trailing slash.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>const LAUNCHER_ROOT: &amp;str = "https://apps.test/";
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1071"><code>authorization-server-rust/tests/integration/client_registration.rs</code> line 1071</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-AUTHORIZATION_APP_ROOT" class="item-anchor"></div>
+
+<p>The redirect the Authorization app at <a href="test-fixtures.html#item-AUTHORIZATION_URL"><code>AUTHORIZATION_URL</code></a> presents.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>const AUTHORIZATION_APP_ROOT: &amp;str = "https://manage.test/authorization/";
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1074"><code>authorization-server-rust/tests/integration/client_registration.rs</code> line 1074</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-registration_verdict" class="item-anchor"></div>
+
+<p>Load <code>res</code>’s parked consent and return its registration verdict.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn registration_verdict(
+    g: &amp;AuthorizationServer,
+    owner_token: &amp;str,
+    res: &amp;axum::response::Response,
+) -&gt; Value {
+    let request_id = parked_request_id(res);
+    get_oauth_consent(g, owner_token, &amp;request_id).await["registration"].clone()
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1077-L1084"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1077–1084</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<div id="item-a_server_defines_its_launcher_s_and_authorization_app_s_clients" class="item-anchor"></div>
+
+<p>A fresh server defines a client for the launcher and the Authorization
+app it is configured with: each returns only to the folder of its app’s
+page and allows exactly the app’s scopes, in place of the redirects the
+migrations seed, and is trusted on first use.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_server_defines_its_launcher_s_and_authorization_app_s_clients() {
+    let (_g, _owner_token, db) = spin_up();
+
+    for (client_id, root) in [
+        (LAUNCHER_CLIENT_ID, LAUNCHER_ROOT),
+        (AUTHORIZATION_APP_CLIENT_ID, AUTHORIZATION_APP_ROOT),
+    ] {
+        let defined = stored_client(&amp;db, client_id).expect("ensured at boot");
+        assert_eq!(
+            (
+                defined.redirect_uris,
+                defined.registration_source,
+                defined.disabled_at
+            ),
+            (
+                vec![Url::parse(root).expect("a redirect")],
+                RegistrationSource::TrustedOnFirstUse,
+                None
+            ),
+            "{client_id}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1091-L1113"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1091–1113</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_host_ensured_client_is_never_registered_over_deleted_or_disabled"><a class="header" href="#a_host_ensured_client_is_never_registered_over_deleted_or_disabled"><code>a_host_ensured_client_is_never_registered_over_deleted_or_disabled</code></a></h3>
+<div id="item-a_host_ensured_client_is_never_registered_over_deleted_or_disabled" class="item-anchor"></div>
+
+<p>The clients the host ensures can be read here, but a registration naming
+one or a delete of one is <code>403 HostEnsuredClient</code>, with or without a row,
+and a disable is <code>409 EssentialClient</code>. The row stays as it was, a boot
+puts back a row removed by hand, and the launcher still signs in
+afterwards with no registration change.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_host_ensured_client_is_never_registered_over_deleted_or_disabled() {
+    let (g, owner_token, db) = spin_up();
+
+    for client_id in [LAUNCHER_CLIENT_ID, AUTHORIZATION_APP_CLIENT_ID] {
+        let ensured = stored_client(&amp;db, client_id).expect("ensured at boot");
+        let refused = serde_json::json!({ "error": "HostEnsuredClient", "clientId": client_id });
+
+        let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(client_id)).await;
+        assert_eq!(res.status(), StatusCode::FORBIDDEN, "{client_id}");
+        assert_eq!(body_json(res.into_body()).await, refused);
+        let res = delete_registration(&amp;g, &amp;owner_token, client_id).await;
+        assert_eq!(res.status(), StatusCode::FORBIDDEN, "{client_id}");
+        assert_eq!(body_json(res.into_body()).await, refused);
+        let res = disable_client(&amp;g, &amp;owner_token, client_id, Utc::now()).await;
+        assert_eq!(res.status(), StatusCode::CONFLICT, "{client_id}");
+        assert_eq!(
+            body_json(res.into_body()).await,
+            serde_json::json!({ "error": "EssentialClient", "clientId": client_id })
+        );
+        assert_eq!(stored_client(&amp;db, client_id), Some(ensured), "{client_id}");
+
+        let res = read_registration(
+            &amp;g,
+            &amp;owner_token,
+            &amp;format!("/authorization/register/{client_id}"),
+        )
+        .await;
+        assert_eq!(res.status(), StatusCode::OK, "{client_id}");
+
+        assert!(store_handle(&amp;db)
+            .write(|tx| tx.delete_client(client_id))
+            .expect("remove the row by hand"));
+        let res = delete_registration(&amp;g, &amp;owner_token, client_id).await;
+        assert_eq!(
+            res.status(),
+            StatusCode::FORBIDDEN,
+            "{client_id}: refused with no row, not 404"
+        );
+        assert_eq!(body_json(res.into_body()).await, refused);
+    }
+
+    let g = restart(&amp;db, &amp;[]);
+    for client_id in [LAUNCHER_CLIENT_ID, AUTHORIZATION_APP_CLIENT_ID] {
+        assert!(stored_client(&amp;db, client_id).is_some(), "{client_id}");
+    }
+    let res = get_authorize(
+        &amp;g.router,
+        &amp;db.paired_browser_token,
+        &amp;sign_in_query(LAUNCHER_CLIENT_ID, LAUNCHER_SCOPE_QUERY, LAUNCHER_ROOT),
+    )
+    .await;
+    assert_eq!(
+        registration_verdict(&amp;g, &amp;owner_token, &amp;res).await,
+        serde_json::json!({ "status": "registered" })
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1121-L1176"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1121–1176</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="the_list_names_each_client_s_software_id_and_why_the_server_keeps_it"><a class="header" href="#the_list_names_each_client_s_software_id_and_why_the_server_keeps_it"><code>the_list_names_each_client_s_software_id_and_why_the_server_keeps_it</code></a></h3>
+<p>The Owner’s list is how the launcher tells, in one request, which catalog entries are added and which clients it can’t add or remove. Relies on <a href="../domain/client.html#item-KeptClient--of"><code>KeptClient::of</code></a>. Reads the list through <a href="test-fixtures.html#item-listed_clients"><code>listed_clients</code></a> and <a href="test-fixtures.html#item-find_client"><code>find_client</code></a>.</p>
+<div id="item-the_list_names_each_client_s_software_id_and_why_the_server_keeps_it" class="item-anchor"></div>
+
+<p>The Owner’s list carries the catalog entry, launch address and logo a
+client was registered with, and why the server keeps each client the registration endpoint refuses,
+named as the refusal names it, whether or not the client is essential (the
+FHIR server UI’s is kept but not essential). A client with neither, such as
+a SMART app the migrations seed, carries both as <code>null</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn the_list_names_each_client_s_software_id_and_why_the_server_keeps_it() {
+    let (g, owner_token, _db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+
+    let clients = listed_clients(&amp;g, &amp;owner_token).await;
+    let listed = |client_id: &amp;str| {
+        find_client(&amp;clients, client_id).unwrap_or_else(|| panic!("{client_id} is listed"))
+    };
+    let registered = listed(CATALOG_CLIENT_ID);
+    assert_eq!(
+        registered,
+        &amp;serde_json::json!({
+            "clientId": CATALOG_CLIENT_ID,
+            "name": "Catalog App",
+            "kind": "public",
+            "redirectUris": ["https://app.example/cb"],
+            "allowedScopes": ["openid", "patient/*.rs"],
+            "allowedGrantTypes": ["authorization_code", "refresh_token"],
+            "registeredAt": registered["registeredAt"],
+            "disabledAt": null,
+            "softwareId": "catalog-entry-1",
+            "initiateLoginUri": "https://app.example/launch",
+            "logoUri": "https://app.example/logo.png",
+            "essential": false,
+            "kept": null,
+            "refreshPolicy": registered["refreshPolicy"],
+        }),
+    );
+    let launcher = listed(LAUNCHER_CLIENT_ID);
+    assert_eq!(
+        launcher,
+        &amp;serde_json::json!({
+            "clientId": LAUNCHER_CLIENT_ID,
+            "name": "Wildflower Launcher",
+            "kind": "public",
+            "redirectUris": ["https://apps.test/"],
+            "allowedScopes": [
+                "launch",
+                "launch/patient",
+                "wildflower/launch",
+                "system/*.cruds",
+                "wildflower/*.cruds",
+            ],
+            "allowedGrantTypes": ["authorization_code", "refresh_token"],
+            "registeredAt": launcher["registeredAt"],
+            "disabledAt": null,
+            "softwareId": null,
+            "essential": true,
+            "kept": "host_ensured",
+            "refreshPolicy": {
+                "idleTtlSeconds": 7_200,
+                "maxTtlSeconds": null,
+                "endsWithBrowserSession": true,
+            },
+        }),
+    );
+    for (client_id, essential, kept) in [
+        (WILDFLOWER_HOST_APP_CLIENT_ID, true, "server_defined"),
+        (BROWSER_SESSION_CLIENT_ID, true, "server_defined"),
+        (FHIR_UI_CLIENT_ID, false, "server_defined"),
+        (LAUNCHER_CLIENT_ID, true, "host_ensured"),
+        (AUTHORIZATION_APP_CLIENT_ID, true, "host_ensured"),
+    ] {
+        let client = listed(client_id);
+        assert_eq!(
+            (
+                client.get("essential"),
+                client.get("kept"),
+                client.get("softwareId")
+            ),
+            (
+                Some(&amp;Value::from(essential)),
+                Some(&amp;Value::from(kept)),
+                Some(&amp;Value::Null)
+            ),
+            "{client_id}"
+        );
+    }
+    let seeded_app = listed("41525769337d543d1206bfcca47f2e99");
+    assert_eq!(
+        (seeded_app.get("kept"), seeded_app.get("softwareId")),
+        (Some(&amp;Value::Null), Some(&amp;Value::Null))
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1215-L1299"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1215–1299</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_disabled_host_ensured_client_is_enabled_at_boot"><a class="header" href="#a_disabled_host_ensured_client_is_enabled_at_boot"><code>a_disabled_host_ensured_client_is_enabled_at_boot</code></a></h3>
+<div id="item-a_disabled_host_ensured_client_is_enabled_at_boot" class="item-anchor"></div>
+
+<p>A row stored disabled, as one disabled before these clients were
+essential, is enabled at the next boot, and the launcher signs in again.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_disabled_host_ensured_client_is_enabled_at_boot() {
+    let (_g, owner_token, db) = spin_up();
+    for client_id in [LAUNCHER_CLIENT_ID, AUTHORIZATION_APP_CLIENT_ID] {
+        assert!(store_handle(&amp;db)
+            .write(|tx| tx.set_client_disabled(client_id, Some(Utc::now())))
+            .expect("disable the row by hand"));
+    }
+
+    let g = restart(&amp;db, &amp;[]);
+    for client_id in [LAUNCHER_CLIENT_ID, AUTHORIZATION_APP_CLIENT_ID] {
+        assert_eq!(
+            stored_client(&amp;db, client_id).map(|client| client.disabled_at),
+            Some(None),
+            "{client_id}"
+        );
+    }
+    let res = get_authorize(
+        &amp;g.router,
+        &amp;db.paired_browser_token,
+        &amp;sign_in_query(LAUNCHER_CLIENT_ID, LAUNCHER_SCOPE_QUERY, LAUNCHER_ROOT),
+    )
+    .await;
+    assert_eq!(
+        registration_verdict(&amp;g, &amp;owner_token, &amp;res).await,
+        serde_json::json!({ "status": "registered" })
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1181-L1207"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1181–1207</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_launcher_preview_is_approved_with_a_warning_until_the_next_boot"><a class="header" href="#a_launcher_preview_is_approved_with_a_warning_until_the_next_boot"><code>a_launcher_preview_is_approved_with_a_warning_until_the_next_boot</code></a></h3>
+<p>Restarts through <a href="test-fixtures.html#item-restart_with_host_app_urls"><code>restart_with_host_app_urls</code></a> for the second launcher and Authorization app.</p>
+<div id="item-a_launcher_preview_is_approved_with_a_warning_until_the_next_boot" class="item-anchor"></div>
+
+<p>A copy of the launcher served elsewhere, such as a PR preview, signs in
+under the same client: its new redirect reaches the Owner with a
+warning, and approving it adds the redirect to the row until the next
+boot. After a restart the preview gets the warning again, and no code
+without the Owner, though a standing grant for it remains. A restart
+with another launcher and Authorization app configured defines each row
+for the new page alone.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_launcher_preview_is_approved_with_a_warning_until_the_next_boot() {
+    const PREVIEW_ROOT: &amp;str = "https://apps.test/launcher/pr-7/";
+    let (g, owner_token, db) = spin_up();
+    let defined = stored_client(&amp;db, LAUNCHER_CLIENT_ID).expect("the launcher's client");
+    let preview_sign_in = sign_in_query(LAUNCHER_CLIENT_ID, LAUNCHER_SCOPE_QUERY, PREVIEW_ROOT);
+    let preview_is_new = serde_json::json!({
+        "status": "changed",
+        "redirectUriIsNew": true,
+        "newScopes": [],
+    });
+
+    let res = get_authorize(&amp;g.router, &amp;db.paired_browser_token, &amp;preview_sign_in).await;
+    let request_id = parked_request_id(&amp;res);
+    let consent = get_oauth_consent(&amp;g, &amp;owner_token, &amp;request_id).await;
+    assert_eq!(consent["registration"], preview_is_new);
+    let res = approve_oauth_consent(
+        &amp;g,
+        &amp;owner_token,
+        &amp;request_id,
+        r#"{"approvedScopes":["launch","wildflower/launch","system/*.cruds"],"patientLimit":{"kind":"patients","ids":[]},"acknowledgedRegistrationChange":true,"acknowledgedPatientAccessWidening":false}"#
+            .to_owned(),
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::OK);
+    assert!(stored_client(&amp;db, LAUNCHER_CLIENT_ID)
+        .expect("the launcher's client")
+        .redirect_uris
+        .contains(&amp;Url::parse(PREVIEW_ROOT).expect("a redirect")));
+
+    let g = restart(&amp;db, &amp;[]);
+    assert_eq!(
+        stored_client(&amp;db, LAUNCHER_CLIENT_ID),
+        Some(defined),
+        "the boot drops the approved preview"
+    );
+    let preview_grant = store_handle(&amp;db)
+        .read(|tx| {
+            tx.grant_by_client_and_redirect(
+                LAUNCHER_CLIENT_ID,
+                &amp;Url::parse(PREVIEW_ROOT).expect("a redirect"),
+            )
+        })
+        .expect("read the grant");
+    assert!(preview_grant.is_some(), "the standing grant remains");
+    let res = get_authorize(&amp;g.router, &amp;db.paired_browser_token, &amp;preview_sign_in).await;
+    assert_eq!(
+        registration_verdict(&amp;g, &amp;owner_token, &amp;res).await,
+        preview_is_new,
+        "parked for the Owner again, with the warning"
+    );
+
+    restart_with_host_app_urls(
+        &amp;db,
+        &amp;[],
+        &amp;HostAppUrls {
+            launcher_url: "https://other-launcher.test/",
+            authorization_url: "https://manage.test/team/authorization/index.html?iss=x",
+        },
+    );
+    for (client_id, root) in [
+        (LAUNCHER_CLIENT_ID, "https://other-launcher.test/"),
+        (
+            AUTHORIZATION_APP_CLIENT_ID,
+            "https://manage.test/team/authorization/",
+        ),
+    ] {
+        assert_eq!(
+            stored_client(&amp;db, client_id).map(|client| client.redirect_uris),
+            Some(vec![Url::parse(root).expect("a redirect")]),
+            "{client_id}"
+        );
+    }
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1309-L1381"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1309–1381</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="the_authorization_app_signs_in_from_a_sub_path_with_no_change"><a class="header" href="#the_authorization_app_signs_in_from_a_sub_path_with_no_change"><code>the_authorization_app_signs_in_from_a_sub_path_with_no_change</code></a></h3>
+<div id="item-the_authorization_app_signs_in_from_a_sub_path_with_no_change" class="item-anchor"></div>
+
+<p>The Authorization app at a page under a sub-path, opened with a query,
+signs in from the folder of that page with no registration change.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn the_authorization_app_signs_in_from_a_sub_path_with_no_change() {
+    const AUTHORIZATION_APP_PAGE: &amp;str = "https://manage.test/team/authorization/?iss=x";
+    let (_g, owner_token, db) = spin_up();
+    let g = restart_with_host_app_urls(
+        &amp;db,
+        &amp;[],
+        &amp;HostAppUrls {
+            launcher_url: LAUNCHER_URL,
+            authorization_url: AUTHORIZATION_APP_PAGE,
+        },
+    );
+
+    let res = get_authorize(
+        &amp;g.router,
+        &amp;db.paired_browser_token,
+        &amp;sign_in_query(
+            AUTHORIZATION_APP_CLIENT_ID,
+            "openid",
+            "https://manage.test/team/authorization/",
+        ),
+    )
+    .await;
+    assert_eq!(
+        registration_verdict(&amp;g, &amp;owner_token, &amp;res).await,
+        serde_json::json!({ "status": "registered" })
+    );
+    let res = get_authorize(
+        &amp;g.router,
+        &amp;db.paired_browser_token,
+        &amp;sign_in_query(
+            AUTHORIZATION_APP_CLIENT_ID,
+            "openid",
+            AUTHORIZATION_APP_ROOT,
+        ),
+    )
+    .await;
+    assert_eq!(
+        registration_verdict(&amp;g, &amp;owner_token, &amp;res).await["redirectUriIsNew"],
+        true,
+        "the app's earlier page is no longer registered"
+    );
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1386-L1427"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1386–1427</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="each_registration_route_takes_its_own_client_scope"><a class="header" href="#each_registration_route_takes_its_own_client_scope"><code>each_registration_route_takes_its_own_client_scope</code></a></h3>
+<div id="item-each_registration_route_takes_its_own_client_scope" class="item-anchor"></div>
+
+<p>Registering takes <code>wildflower/Client.c</code>, reading <code>wildflower/Client.r</code> and
+deleting <code>wildflower/Client.d</code>. The scope gate runs before the handler, so
+a refused caller writes nothing.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn each_registration_route_takes_its_own_client_scope() {
+    let (g, owner_token, db) = spin_up();
+    let res = register(&amp;g, &amp;owner_token, &amp;catalog_metadata(CATALOG_CLIENT_ID)).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    let registered = stored_client(&amp;db, CATALOG_CLIENT_ID).expect("stored");
+    let grants_reader = mint_scoped_token(&amp;db, &amp;["wildflower/Grant.r"]);
+    let clients_reader = mint_scoped_token(&amp;db, &amp;["wildflower/Client.r"]);
+    let missing_scopes = |scope: &amp;str| serde_json::json!([scope]);
+
+    let res = register(&amp;g, &amp;clients_reader, &amp;catalog_metadata("another-app")).await;
+    assert_eq!(res.status(), StatusCode::FORBIDDEN);
+    assert_eq!(
+        body_json(res.into_body()).await["missingScopes"],
+        missing_scopes("wildflower/Client.c")
+    );
+    assert!(stored_client(&amp;db, "another-app").is_none());
+
+    let res = read_registration(
+        &amp;g,
+        &amp;grants_reader,
+        &amp;format!("/authorization/register/{CATALOG_CLIENT_ID}"),
+    )
+    .await;
+    assert_eq!(res.status(), StatusCode::FORBIDDEN);
+    assert_eq!(
+        body_json(res.into_body()).await["missingScopes"],
+        missing_scopes("wildflower/Client.r")
+    );
+
+    let res = delete_registration(&amp;g, &amp;clients_reader, CATALOG_CLIENT_ID).await;
+    assert_eq!(res.status(), StatusCode::FORBIDDEN);
+    assert_eq!(
+        body_json(res.into_body()).await["missingScopes"],
+        missing_scopes("wildflower/Client.d")
+    );
+    assert_eq!(stored_client(&amp;db, CATALOG_CLIENT_ID), Some(registered));
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1433-L1469"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1433–1469</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+<h3 id="a_loopback_http_redirect_is_registered"><a class="header" href="#a_loopback_http_redirect_is_registered"><code>a_loopback_http_redirect_is_registered</code></a></h3>
+<div id="item-a_loopback_http_redirect_is_registered" class="item-anchor"></div>
+
+<p>A plain <code>http</code> redirect is registered only to a loopback host:
+<code>localhost</code>, an address in <code>127.0.0.0/8</code>, or <code>[::1]</code>.</p>
+<pre class="playground"><code class="language-rust"><span class="boring">#![allow(unused)]
+</span><span class="boring">fn main() {
+</span>async fn a_loopback_http_redirect_is_registered() {
+    let (g, owner_token, db) = spin_up();
+    let mut metadata = catalog_metadata(CATALOG_CLIENT_ID);
+    metadata["redirect_uris"] = serde_json::json!([
+        "http://localhost:5173/",
+        "http://127.0.0.1:8080/cb",
+        "http://127.20.0.9/cb",
+        "http://[::1]:3000/cb",
+        "https://app.example/cb",
+    ]);
+    let res = register(&amp;g, &amp;owner_token, &amp;metadata).await;
+    assert_eq!(res.status(), StatusCode::CREATED);
+    assert_eq!(
+        body_json(res.into_body()).await["redirect_uris"],
+        metadata["redirect_uris"]
+    );
+    assert!(stored_client(&amp;db, CATALOG_CLIENT_ID).is_some());
+}
+<span class="boring">}</span></code></pre>
+<p class="code-source"><a href="https://github.com/wildflowerhealthio/Wildflower/blob/e5021bbb974a763bd69a69c8bec178fbf9a8a7b7/apps/host/wildflower-server/authorization-server-rust/tests/integration/client_registration.rs#L1578-L1595"><code>authorization-server-rust/tests/integration/client_registration.rs</code> lines 1578–1595</a> · <a href="https://wildflowerhealth.io/code-index/authorization-server/">authorization-server in the code index</a></p>
+
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../../authorization-server/integration-tests/client-management.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../../authorization-server/integration-tests/grant-flows.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../../authorization-server/integration-tests/client-management.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../../authorization-server/integration-tests/grant-flows.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../../mark-09e88c2c.min.js"></script>
+        <script src="../../searcher-09f2665d.js"></script>
+
+        <script src="../../clipboard-1626706a.min.js"></script>
+        <script src="../../highlight-abc7f01d.js"></script>
+        <script src="../../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+        <script src="../../assets/mermaid-init-5ac7ee47.js"></script>
+
+
+
+    </div>
+    </body>
+</html>
